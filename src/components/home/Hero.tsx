@@ -78,6 +78,7 @@ export function Hero({ locale, dict, image }: Props) {
           <p className="animate-settle mt-8 max-w-xl text-lg leading-relaxed text-pearl-200/75 sm:text-xl">
             {dict.subtitle}
           </p>
+          {dict.priceLine && <p className="animate-settle mt-4 max-w-xl text-base leading-relaxed text-gold-300 sm:text-lg">{dict.priceLine}</p>}
 
           <div style={delay(0.3)} className="animate-rise mt-10 flex flex-col gap-3 sm:flex-row">
             <Link href={href(locale, 'products')} className="btn-gold">

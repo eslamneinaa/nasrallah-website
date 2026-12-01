@@ -13,6 +13,7 @@ import { siteConfig } from '@/config/site'
 import { fill, getDictionary, href, pick } from '@/i18n'
 import { categoryHref } from '@/lib/category-content'
 import { popularProducts } from '@/lib/category-guides'
+import { formatPrice, priceSpan } from '@/lib/product-details'
 import { imageAlt } from '@/lib/types'
 import { getCatalog, getClientLogos, getFeaturedProducts } from '@/lib/sanity/api'
 import { homeSearches } from '@/lib/search-terms'
@@ -39,6 +40,8 @@ export default async function HomePage({ params }: LocaleParams) {
   const dict = getDictionary(locale)
   const [featured, clients, { products }] = await Promise.all([getFeaturedProducts(6), getClientLogos(), getCatalog()])
   const popular = popularProducts.flatMap((s) => products.find((p) => p.slug === s) ?? [])
+  const span = priceSpan(products.map((p) => p.slug))
+  const heroDict = { ...dict.hero, priceLine: span ? fill(dict.hero.priceLine, { min: formatPrice(span.min), max: formatPrice(span.max) }) : '' }
 
   const faq = dict.faq.items.map(({ q, a }) => ({
     q,
@@ -67,7 +70,7 @@ export default async function HomePage({ params }: LocaleParams) {
 
   return (
     <>
-      <Hero locale={locale} dict={dict.hero} image={{ url: '/products/interior-oak-drawers.webp', alt: dict.hero.imageAlt }} />
+      <Hero locale={locale} dict={heroDict} image={{ url: '/products/interior-oak-drawers.webp', alt: dict.hero.imageAlt }} />
 
       {/* Intro */}
       <section id="intro" className="bg-khatam-light scroll-mt-20 py-24 sm:py-32">

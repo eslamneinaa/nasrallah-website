@@ -16,6 +16,11 @@ type SupplyCopy = {
   stepsTitle: string
   steps: string[]
   clientsTitle: string
+  officeTitle: string
+  officeIntro: string
+  homeTitle: string
+  homeIntro: string
+  cols: [string, string, string]
   cta: string
   faq: FaqItem[]
 }
@@ -25,6 +30,22 @@ type SupplyCopy = {
  * Only what the business states elsewhere on the site: quotations for quantities,
  * more than 1,000 clients, free delivery with the heavy-safe restriction.
  */
+/** Office-suitable models listed with their prices on the supply page. */
+export const officeSafes = [
+  'uchida-night-deposit-safe',
+  'uchida-deposit-safe',
+  'kurogane-compact-wing-safe',
+  'uchida-beige-digital-safe',
+  'uchida-fire-resistant-records-cabinet',
+  'sakura-fire-resistant-filing-cabinet',
+  'uchida-black-digital-safe',
+  'uchida-full-height-fire-resistant-safe',
+  'uchida-white-safe-with-steel-shelves',
+  'uchida-black-safe-with-steel-shelves',
+  'sakura-multi-lock-safe',
+  'uchida-double-door-safe',
+]
+
 export const businessSupply: Record<Locale, SupplyCopy> = {
   ar: {
     metaTitle: 'توريد خزائن ولوكرات للشركات في قطر — عروض أسعار بالكميات',
@@ -76,6 +97,11 @@ export const businessSupply: Record<Locale, SupplyCopy> = {
       'التوصيل مجاني داخل قطر، والخزائن التي يزيد وزنها على 50 كجم يخضع توصيلها للتقييد طبقًا للموقع الداخلي للعميل، فأخبرونا بالطوابق والمداخل مسبقًا.',
     ],
     clientsTitle: 'من الجهات التي تثق بنا',
+    officeTitle: 'خزائن المكاتب في قطر',
+    officeIntro: 'خزائن تناسب المكاتب والشركات لحفظ النقود والمستندات والسجلات، مرتبة من الأقل سعرًا. الأسعار بالريال القطري، والتوصيل مجاني داخل قطر.',
+    homeTitle: 'خزائن المنازل والبيوت في قطر',
+    homeIntro: 'خزائن تناسب البيوت لحفظ الذهب والجوازات والنقود والمجوهرات، مرتبة من الأقل سعرًا. الأسعار بالريال القطري، والتوصيل مجاني داخل قطر.',
+    cols: ['الخزنة', 'الموديل', 'السعر'],
     cta: 'اطلب عرض سعر للكميات',
     faq: [
       {
@@ -142,6 +168,11 @@ export const businessSupply: Record<Locale, SupplyCopy> = {
       'Delivery within Qatar is free; for safes over 50 kg it is subject to restrictions depending on access at the customer’s site, so tell us about floors and entrances in advance.',
     ],
     clientsTitle: 'Some of the organisations that trust us',
+    officeTitle: 'Office safes in Qatar',
+    officeIntro: 'Safes suited to offices and companies for cash, documents and records, from the lowest price up. Prices in Qatari riyals, with free delivery within Qatar.',
+    homeTitle: 'Home safes in Qatar',
+    homeIntro: 'Safes suited to homes for gold, passports, cash and jewellery, from the lowest price up. Prices in Qatari riyals, with free delivery within Qatar.',
+    cols: ['Safe', 'Model', 'Price'],
     cta: 'Request a quote for quantities',
     faq: [
       {

@@ -12,7 +12,7 @@ import { fill, getDictionary, href, pick } from '@/i18n'
 import { getArticle } from '@/lib/articles'
 import { categoryContent, collections } from '@/lib/category-content'
 import { categoryGuides, categoryHighlights } from '@/lib/category-guides'
-import { productDetails } from '@/lib/product-details'
+import { formatPrice, priceSpan, productDetails } from '@/lib/product-details'
 import { getCatalog } from '@/lib/sanity/api'
 import { pageMetadata, resolveLocale } from '@/lib/seo'
 import { categoryAliases, categoryTerms } from '@/lib/search-terms'
@@ -62,7 +62,9 @@ export default async function CategoryPage({ params }: Props) {
     const d = productDetails[p.slug]
     return d && (d.model || d.price) ? [{ p, d }] : []
   })
-  const prices = compared.flatMap(({ d }) => (d.price ? [d.price] : []))
+  // Listed prices in this category or collection (products priced on request are left out).
+  const span = priceSpan(items.map((p) => p.slug))
+  const priceLine = span && (span.count > 1 ? fill(dict.categoryPage.priceRange, { min: formatPrice(span.min), max: formatPrice(span.max) }) : fill(dict.categoryPage.priceSingle, { min: formatPrice(span.min) }))
   const fmt = (n: number) => new Intl.NumberFormat('en-US').format(n)
   const highlights = (categoryHighlights[slug] ?? []).flatMap((s) => products.find((p) => p.slug === s) ?? [])
   const join = (i: number) => (i === 0 ? '' : i === highlights.length - 1 ? (locale === 'ar' ? ' و' : ' and ') : locale === 'ar' ? '، ' : ', ')
@@ -95,6 +97,21 @@ export default async function CategoryPage({ params }: Props) {
           { name: label, item: pageUrl },
         ].map((crumb, i) => ({ '@type': 'ListItem', position: i + 1, ...crumb })),
       },
+      ...(span
+        ? [
+            {
+              '@type': 'AggregateOffer',
+              '@id': `${pageUrl}#offers`,
+              name: copy.heading,
+              url: pageUrl,
+              priceCurrency: 'QAR',
+              lowPrice: span.min,
+              highPrice: span.max,
+              offerCount: span.count,
+              seller: { '@id': `${siteConfig.url}/#business` },
+            },
+          ]
+        : []),
       ...(guide
         ? [
             {
@@ -125,6 +142,7 @@ export default async function CategoryPage({ params }: Props) {
               </p>
             ))}
             {categoryAliases[slug] && <p className="leading-loose text-ink-500">{categoryAliases[slug][locale]}</p>}
+            {priceLine && <p className="font-medium leading-loose text-maroon-900">{priceLine}</p>}
             {highlights.length > 0 && (
               <p className="leading-loose text-ink-500">
                 {dict.categoryPage.highlights}{' '}
@@ -163,11 +181,6 @@ export default async function CategoryPage({ params }: Props) {
           {compared.length > 1 && (
             <section className="mx-auto mt-20 max-w-5xl">
               <h2 className="display text-[1.75rem] leading-snug text-maroon-900 sm:text-3xl">{fill(dict.categoryPage.compareTitle, { label })}</h2>
-              {prices.length > 1 && (
-                <p className="mt-3 text-ink-500">
-                  {fill(dict.categoryPage.priceRange, { min: fmt(Math.min(...prices)), max: fmt(Math.max(...prices)) })}
-                </p>
-              )}
               <div className="mt-6 overflow-x-auto border border-gold-500/30 bg-pearl-50">
                 <table className="w-full min-w-[40rem] text-start text-sm">
                   <thead className="bg-pearl-100 text-ink-500">

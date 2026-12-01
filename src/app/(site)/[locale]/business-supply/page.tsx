@@ -9,8 +9,9 @@ import { PageHero } from '@/components/PageHero'
 import { SectionHeading } from '@/components/SectionHeading'
 import { siteConfig } from '@/config/site'
 import { getDictionary, href, pick } from '@/i18n'
-import { businessSupply } from '@/lib/business-supply'
-import { categoryHref } from '@/lib/category-content'
+import { businessSupply, officeSafes } from '@/lib/business-supply'
+import { categoryHref, collections } from '@/lib/category-content'
+import { formatPrice, productDetails } from '@/lib/product-details'
 import { getCatalog, getClientLogos } from '@/lib/sanity/api'
 import { pageMetadata, resolveLocale, type LocaleParams } from '@/lib/seo'
 
@@ -25,7 +26,17 @@ export default async function BusinessSupplyPage({ params }: LocaleParams) {
   const locale = await resolveLocale(params)
   const dict = getDictionary(locale)
   const t = businessSupply[locale]
-  const [{ categories }, clients] = await Promise.all([getCatalog(), getClientLogos()])
+  const [{ categories, products }, clients] = await Promise.all([getCatalog(), getClientLogos()])
+  // Models with their sheet prices, cheapest first; products priced on request go last.
+  const priced = (slugs: string[]) =>
+    slugs
+      .flatMap((s) => products.find((p) => p.slug === s) ?? [])
+      .map((p) => ({ p, d: productDetails[p.slug] ?? {} }))
+      .sort((a, b) => (a.d.price ?? Infinity) - (b.d.price ?? Infinity))
+  const lists = [
+    { title: t.officeTitle, intro: t.officeIntro, rows: priced(officeSafes) },
+    { title: t.homeTitle, intro: t.homeIntro, rows: priced(collections['home-safes'].products) },
+  ]
   const categoryName = (slug: string) => pick(categories.find((c) => c.slug === slug)?.title, locale)
   const pageUrl = siteConfig.url + href(locale, 'business-supply')
 
@@ -86,6 +97,41 @@ export default async function BusinessSupplyPage({ params }: LocaleParams) {
               </StaggerItem>
             ))}
           </Stagger>
+
+          {lists.map((list) => (
+            <section key={list.title} className="mx-auto mt-20 max-w-4xl">
+              <h2 className="display text-[1.75rem] leading-snug text-maroon-900 sm:text-3xl">{list.title}</h2>
+              <p className="mt-3 leading-relaxed text-ink-500">{list.intro}</p>
+              <div className="mt-6 overflow-x-auto border border-gold-500/30 bg-pearl-50">
+                <table className="w-full min-w-[34rem] text-start text-sm">
+                  <thead className="bg-pearl-100 text-ink-500">
+                    <tr>
+                      {t.cols.map((c) => (
+                        <th key={c} scope="col" className="px-4 py-3 text-start font-medium">
+                          {c}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {list.rows.map(({ p, d }) => (
+                      <tr key={p.slug} className="border-t border-pearl-300">
+                        <th scope="row" className="px-4 py-3 text-start font-normal">
+                          <Link href={href(locale, `products/${p.slug}`)} className="text-maroon-800 underline decoration-gold-500/60 underline-offset-4 hover:decoration-maroon-800">
+                            {pick(p.name, locale)}
+                          </Link>
+                        </th>
+                        <td className="px-4 py-3 whitespace-nowrap" dir="ltr">{d.model ?? '—'}</td>
+                        <td className="px-4 py-3 whitespace-nowrap font-medium text-maroon-900">
+                          {d.price ? (locale === 'ar' ? `${formatPrice(d.price)} ر.ق` : `QAR ${formatPrice(d.price)}`) : dict.product.priceOnRequest}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          ))}
 
           <div className="mx-auto mt-20 max-w-3xl">
             <h2 className="display text-[1.75rem] leading-snug text-maroon-900 sm:text-3xl">{t.stepsTitle}</h2>

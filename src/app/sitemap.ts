@@ -10,6 +10,11 @@ import { durationSeconds, showcaseVideos } from '@/lib/videos'
 
 export const dynamic = 'force-static'
 
+const latestDate = (dates: (Date | undefined)[]) => {
+  const valid = dates.filter((d): d is Date => !!d)
+  return valid.length ? new Date(Math.max(...valid.map((d) => d.getTime()))) : undefined
+}
+
 const staticPaths = ['/', 'about', 'products', 'videos', 'business-supply', 'request-quote', 'contact', 'safe-buying-guide', 'articles', 'privacy-policy']
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -41,7 +46,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         : path.startsWith('brands/')
           ? brandLastmod(path.slice(7))
           : path === 'business-supply'
-            ? (fileDate('src/lib/business-supply.ts') ?? pageLastmod(path))
+            ? (latestDate([fileDate('src/lib/business-supply.ts'), pageLastmod(path)]) ?? pageLastmod(path))
             : pageLastmod(path))
 
   return paths.flatMap((path) =>

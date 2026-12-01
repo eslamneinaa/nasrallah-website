@@ -28,6 +28,7 @@ const en = {
     rotating: ['what you treasure', 'vital documents', 'jewellery & watches', 'institutional records'],
     subtitle:
       'Since 1906, Nasrallah Trading Est has protected what matters most. Today we bring cash safes, jewellery safes, fire-resistant safes, filing cabinets, steel cupboards and lockers from UCHIDA, SAKURA, GODREJ and KUROGANE to ministries, banks, companies and private clients across Qatar.',
+    priceLine: 'Our safes and cabinets range from QAR {min} to QAR {max}, with free delivery across Qatar.',
     ctaPrimary: 'Explore the collection',
     ctaSecondary: 'Request a quote',
     stats: [
@@ -317,6 +318,7 @@ const en = {
     highlights: 'Highlights in this range:',
     compareTitle: 'Quick comparison: {label}',
     priceRange: 'Prices from QAR {min} to QAR {max}, with free delivery within Qatar.',
+    priceSingle: 'The listed price in this range is QAR {min}; other products are priced on request, with free delivery within Qatar.',
     compareCols: ['Product', 'Model', 'Fire rating', 'Outside (W × H × D)', 'Weight', 'Price'],
   },
   ctaBand: {

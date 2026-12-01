@@ -115,6 +115,15 @@ const dims = ([w, h, d]: Dims): [string, string] => [
   `العرض ${n(w)} × الارتفاع ${n(h)} × العمق ${n(d)} سم`,
 ]
 
+/** Lowest and highest listed price among these products (products priced on request are left out). */
+export function priceSpan(slugs: string[]) {
+  const prices = slugs.flatMap((s) => (productDetails[s]?.price ? [productDetails[s].price as number] : []))
+  return prices.length ? { min: Math.min(...prices), max: Math.max(...prices), count: prices.length } : undefined
+}
+
+/** 27450 → "27,450", Latin digits like the rest of the site. */
+export const formatPrice = (n: number) => new Intl.NumberFormat('en-US').format(n)
+
 /** Over 50 kg, delivery depends on access at the customer's site (stairs, doors, lifts). */
 export const HEAVY_KG = 50
 export const isHeavy = (slug: string) => (productDetails[slug]?.weightKg ?? 0) > HEAVY_KG

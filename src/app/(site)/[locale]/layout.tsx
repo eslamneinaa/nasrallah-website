@@ -9,6 +9,7 @@ import { WhatsAppFloat } from '@/components/WhatsAppFloat'
 import { siteConfig, socialProfiles, websiteJsonLd } from '@/config/site'
 import { dirOf, getDictionary, inBothLanguages, locales } from '@/i18n'
 import { fontVariables } from '@/lib/fonts'
+import { formatPrice, priceSpan } from '@/lib/product-details'
 import { getCatalog } from '@/lib/sanity/api'
 import { pageMetadata, resolveLocale, type LocaleParams } from '@/lib/seo'
 import { pageTerms } from '@/lib/search-terms'
@@ -42,7 +43,9 @@ export async function generateMetadata({ params }: LocaleParams): Promise<Metada
 export default async function LocaleLayout({ children, params }: LocaleParams & { children: ReactNode }) {
   const locale = await resolveLocale(params)
   const dict = getDictionary(locale)
-  const { categories } = await getCatalog()
+  const { categories, products } = await getCatalog()
+  // The cheapest and dearest listed price in the catalogue, for search engines and AI assistants.
+  const span = priceSpan(products.map((p) => p.slug))
 
   const business = {
     '@type': 'Store',
@@ -58,6 +61,8 @@ export default async function LocaleLayout({ children, params }: LocaleParams & 
     brand: siteConfig.brands.map((name) => ({ '@type': 'Brand', name })),
     knowsAbout: ['Safes', 'Cash safes', 'Jewellery safes', 'Fire-resistant safes', 'Filing cabinets', 'Luxury safes', 'Safe opening', 'Steel safes', 'Steel cabinets', 'Steel lockers', 'خزائن', 'خزائن نقود', 'خزائن مجوهرات', 'تجوري', 'خزنة حديدية', 'خزانة حديدية', 'تجوري حديد'],
     areaServed: { '@type': 'Country', name: 'Qatar' },
+    ...(span ? { priceRange: `QAR ${formatPrice(span.min)} – QAR ${formatPrice(span.max)}` } : {}),
+    currenciesAccepted: 'QAR',
     sameAs: socialProfiles,
     email: siteConfig.email,
     telephone: siteConfig.phones.map((p) => p.tel),

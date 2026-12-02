@@ -7,6 +7,8 @@ type CategoryCopy = {
   metaTitle: string
   description: string
   intro: string[]
+  /** A sentence near the intro that links one article, so the category and the article do not compete. */
+  articleLine?: { article: string; before: string; anchor: string; after: string }
 }
 
 /** Landing-page copy for each product category, keyed by category slug. */
@@ -217,6 +219,7 @@ export const categoryContent: Record<string, Record<Locale, CategoryCopy>> = {
       metaTitle: 'لوكرات حديد في قطر — لوكرات موظفين ومدارس وأندية GODREJ',
       description:
         'لوكرات حديدية من GODREJ في قطر: من باب واحد إلى ستة أبواب في العمود، للموظفين والمدارس والأندية والمصانع، بلونَي البيج والزيتي، مع توصيل مجاني.',
+      articleLine: { article: 'rust-resistant-steel-lockers-in-qatar', before: 'تختارون لوكرات لمكان رطب؟ اقرؤوا دليلنا عن ', anchor: 'لوكرات حديد مقاومة للصدأ في قطر', after: '.' },
       intro: [
         'اللوكر يمنح كل موظف أو طالب مكانًا خاصًا بقفل لحفظ أغراضه. نوفّر لوكرات GODREJ الحديدية من باب واحد لتعليق الملابس وزيّ العمل إلى ستة أبواب للهواتف والمحافظ.',
         'أخبرونا بعدد الأشخاص وما يحتاج كل منهم إلى حفظه، ونرشّح لكم التوزيع المناسب مع عرض سعر شامل.',
@@ -224,9 +227,10 @@ export const categoryContent: Record<string, Record<Locale, CategoryCopy>> = {
     },
     en: {
       heading: 'Steel Lockers in Qatar',
-      metaTitle: 'Steel Lockers in Qatar — Rust-Resistant Staff & School Lockers',
+      metaTitle: 'Steel Lockers in Qatar — Staff, School & Gym Lockers',
       description:
         'GODREJ steel lockers in Qatar: one to six doors per column, for staff, schools, clubs and factories, in beige and olive, with free delivery.',
+      articleLine: { article: 'rust-resistant-steel-lockers-in-qatar', before: 'Choosing lockers for a humid space? Read our guide to ', anchor: 'rust-proof steel lockers in Qatar', after: '.' },
       intro: [
         'A locker gives every employee or student a private, lockable place for their belongings. We carry GODREJ steel lockers from a single door for hanging uniforms to six doors for phones and wallets.',
         'Tell us how many people need lockers and what each needs to store, and we will recommend the right layout with a full quotation.',

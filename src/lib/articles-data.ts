@@ -933,19 +933,20 @@ export const articleSources: ArticleSource[] = [
     slug: 'rust-resistant-steel-lockers-in-qatar',
     date: '2026-11-17',
     title: {
-      ar: 'اللوكرات الحديد في قطر: كيف تختارون لوكرات مقاومة للصدأ والرطوبة؟',
-      en: 'Steel Lockers in Qatar: How to Choose Lockers That Stand Up to Rust and Humidity',
+      ar: 'لوكرات حديد مقاومة للصدأ في قطر: كيف تختارون لوكرات تصمد أمام الرطوبة؟',
+      en: 'Rust-Proof Steel Lockers in Qatar: How to Choose Lockers That Resist Rust',
     },
     seoTitle: {
-      en: 'Steel Lockers in Qatar: Choosing Lockers That Resist Rust',
+      ar: 'لوكرات حديد مقاومة للصدأ في قطر: كيف تختارونها؟',
+      en: 'Rust-Proof Steel Lockers in Qatar: How to Choose Them',
     },
     description: {
-      ar: 'كيف تختارون لوكرات حديد في قطر تصمد أمام الرطوبة والصدأ، وأين تضعونها، وكيف تعتنون بها، وكم بابًا تحتاجون. لوكرات GODREJ للموظفين والمدارس والأندية.',
-      en: 'Steel lockers in Qatar that stand up to humidity and rust: where to put them, how to care for them and how many doors you need. GODREJ lockers.',
+      ar: 'لوكرات حديد مقاومة للصدأ في قطر: كيف تختارون لوكرات تصمد أمام الرطوبة، وأين تضعونها، وكيف تعتنون بها، وكم بابًا تحتاجون.',
+      en: 'Rust-proof steel lockers in Qatar: how to choose lockers that stand up to humidity, where to put them, how to care for them and how many doors you need.',
     },
     keywords: {
-      ar: 'لوكرات حديد في قطر، لوكر مقاوم للصدأ، لوكرات موظفين، لوكرات مدارس، لوكرات أندية، خزائن حديدية للموظفين',
-      en: 'steel lockers Qatar, rust proof lockers, rust resistant lockers, staff lockers, school lockers, gym lockers Doha',
+      ar: 'لوكرات حديد مقاومة للصدأ في قطر، لوكر مقاوم للصدأ، لوكرات مقاومة للرطوبة، منع صدأ اللوكرات',
+      en: 'rust proof lockers in Qatar, rust-proof steel lockers, rust resistant lockers, lockers for humid places, locker rust prevention',
     },
     body: {
       ar: [

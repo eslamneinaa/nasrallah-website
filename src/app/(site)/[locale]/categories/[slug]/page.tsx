@@ -143,6 +143,18 @@ export default async function CategoryPage({ params }: Props) {
             ))}
             {categoryAliases[slug] && <p className="leading-loose text-ink-500">{categoryAliases[slug][locale]}</p>}
             {priceLine && <p className="font-medium leading-loose text-maroon-900">{priceLine}</p>}
+            {copy.articleLine && getArticle(copy.articleLine.article) && (
+              <p className="leading-loose text-ink-500">
+                {copy.articleLine.before}
+                <Link
+                  href={href(locale, `articles/${copy.articleLine.article}`)}
+                  className="text-maroon-800 underline decoration-gold-500/60 underline-offset-4 hover:decoration-maroon-800"
+                >
+                  {copy.articleLine.anchor}
+                </Link>
+                {copy.articleLine.after}
+              </p>
+            )}
             {highlights.length > 0 && (
               <p className="leading-loose text-ink-500">
                 {dict.categoryPage.highlights}{' '}

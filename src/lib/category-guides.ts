@@ -44,7 +44,7 @@ export const categoryGuides: Record<string, Record<Locale, CategoryGuide>> = {
         },
         {
           q: 'من يبيع خزنة مقاومة للحريق ساعتين في الدوحة؟',
-          a: 'نوفّرها في معرضنا بسوق العين، ومنها: UCHIDA موديل BK-172KE وBK-265KE وUBO-335E وPB-103 وPB-104 وE-526، وSAKURA موديل EFI703. كلها مقاومة للحريق لمدة ساعتين، ومقاساتها وأسعارها في جدول المقارنة بهذه الصفحة.',
+          a: 'نوفّرها في معرضنا بسوق العين، ومنها: UCHIDA موديل BK-172KE وBK-265KE وUBO-335E وPB-103 وPB-104 وPB-410 وE-526، وSAKURA موديل EFI703. كلها مقاومة للحريق لمدة ساعتين، ومقاساتها وأسعارها في جدول المقارنة بهذه الصفحة.',
         },
         {
           q: 'هل الخزنة المقاومة للحريق تحمي الفلاشات والهارد ديسك؟',
@@ -86,7 +86,7 @@ export const categoryGuides: Record<string, Record<Locale, CategoryGuide>> = {
         },
         {
           q: 'Who sells a 2-hour fire-rated safe in Doha?',
-          a: 'We do, at our Souq Al Ein showroom: UCHIDA models BK-172KE, BK-265KE, UBO-335E, PB-103, PB-104 and E-526, and SAKURA model EFI703, all rated for two hours. Their sizes and prices are in the comparison table on this page.',
+          a: 'We do, at our Souq Al Ein showroom: UCHIDA models BK-172KE, BK-265KE, UBO-335E, PB-103, PB-104, PB-410 and E-526, and SAKURA model EFI703, all rated for two hours. Their sizes and prices are in the comparison table on this page.',
         },
         {
           q: 'Will a fireproof safe protect USB drives and hard disks?',

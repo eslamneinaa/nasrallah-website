@@ -43,6 +43,7 @@ export const officeSafes = [
   'uchida-white-safe-with-steel-shelves',
   'uchida-black-safe-with-steel-shelves',
   'sakura-multi-lock-safe',
+  'uchida-double-door-digital-safe',
   'uchida-double-door-safe',
 ]
 

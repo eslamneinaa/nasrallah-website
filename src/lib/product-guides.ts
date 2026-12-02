@@ -91,6 +91,16 @@ export const productGuides: Record<string, Record<Locale, Guide>> = {
       faq: { q: 'Why choose a double-door safe?', a: 'Two doors give a wider opening and more room inside, so the contents of a large safe are easier to see and organise.' },
     },
   },
+  'uchida-double-door-digital-safe': {
+    ar: {
+      idealFor: ['المكاتب والشركات التي تحفظ ملفات ونقودًا كثيرة', 'البنوك والمؤسسات والجهات الحكومية', 'البيوت الكبيرة التي تريد خزنة رئيسية للعقود والذهب والنقود'],
+      faq: { q: 'ما الفرق بين هذه الخزنة وخزنة UCHIDA ببابين موديل E-526؟', a: 'كلتاهما ببابين وتصنيف حريق ساعتين وبالعرض والعمق نفسيهما تقريبًا، لكن PB-410 بلوحة أرقام رقمية بشاشة ومفتاح، وE-526 بقفل رقمي دوّار ومفتاح. وPB-410 أخف وأقصر: 400 كجم وارتفاع 127 سم، مقابل 550 كجم و157 سم.' },
+    },
+    en: {
+      idealFor: ['Offices and companies keeping a lot of files and cash', 'Banks, institutions and government bodies', 'Large homes that want one main safe for contracts, gold and cash'],
+      faq: { q: 'How does this safe differ from the UCHIDA E-526 double-door safe?', a: 'Both have two doors, a 2-hour fire rating and almost the same width and depth, but the PB-410 has a digital keypad with display and a key, while the E-526 has a combination dial and key. The PB-410 is lighter and shorter: 400 kg and 127 cm high, against 550 kg and 157 cm.' },
+    },
+  },
   'sakura-multi-lock-safe': {
     ar: {
       idealFor: ['من يريد أكثر من طريقة للفتح: البصمة والرقم والمفتاح', 'البيوت والمكاتب التي يتشارك فيها أكثر من شخص الخزنة', 'حفظ النقود والذهب والمستندات'],

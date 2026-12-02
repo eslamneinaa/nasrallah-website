@@ -961,7 +961,35 @@ const catalogue: Product[] = [
     ],
     isFeatured: false,
     order: 6,
+  },  {
+    _id: 'p54',
+    slug: 'uchida-double-door-digital-safe',
+    name: { en: 'UCHIDA Fire-Resistant Double-Door Digital Safe, Model PB-410', ar: 'خزنة UCHIDA مقاومة للحريق ببابين وقفل رقمي موديل PB-410' },
+    category: fire,
+    shortDesc: {
+      en: 'A large UCHIDA double-door safe with a digital keypad and display, a key lock and two handles, opening onto shelves and lockable drawers.',
+      ar: 'خزنة UCHIDA كبيرة ببابين، بلوحة أرقام رقمية بشاشة وقفل بمفتاح ومقبضين، تنفتح على أرفف وأدراج بقفل.',
+    },
+    fullDesc: desc(
+      'An UCHIDA double-door safe for offices, institutions and homes that keep a lot: with both doors open the whole front of the safe is clear, so everything inside is in view at once. A digital keypad with a display and a key lock sit on the right-hand door, beside two handles, and the doors swing on four external hinges. Inside, shelves and lockable drawers below keep files, cash and valuables in order.',
+      'خزنة UCHIDA ببابين للمكاتب والمؤسسات والبيوت التي تحفظ الكثير: حين يُفتح البابان تنكشف واجهة الخزنة كلها، فيظهر المحتوى أمامكم دفعة واحدة. لوحة أرقام رقمية بشاشة وقفل بمفتاح على الباب الأيمن بجوار مقبضين، ويدور البابان على أربع مفصلات خارجية. وفي الداخل أرفف وأدراج سفلية بقفل لترتيب الملفات والنقود والمقتنيات.',
+    ),
+    images: [
+      img('uchida-double-door-digital-safe', 1086, 1448, 'Light grey UCHIDA double-door safe, model PB-410, with a digital keypad and display, a key lock and two handles', 'خزنة UCHIDA رمادية فاتحة ببابين موديل PB-410 بلوحة أرقام رقمية بشاشة وقفل مفتاح ومقبضين'),
+      img('uchida-double-door-digital-safe-open', 1448, 1086, 'The UCHIDA PB-410 safe with both doors open on two shelves and two lockable drawers', 'خزنة UCHIDA موديل PB-410 وبابها مفتوحان على رفّين ودرجين بقفل'),
+      img('uchida-double-door-digital-safe-open-door', 1189, 1323, 'The UCHIDA PB-410 safe with one door open on two shelves and a lockable drawer', 'خزنة UCHIDA موديل PB-410 بباب مفتوح على رفّين ودرج بقفل'),
+    ],
+    specTable: [
+      brand,
+      spec('Doors', 'الأبواب', 'Two', 'بابان'),
+      spec('Lock', 'القفل', 'Digital keypad with display, and key', 'لوحة أرقام رقمية بشاشة، ومفتاح'),
+      spec('Interior', 'التجهيز الداخلي', 'Shelves and lockable drawers', 'أرفف وأدراج بقفل'),
+      spec('Hinges', 'المفصلات', 'Four external hinges', 'أربع مفصلات خارجية'),
+    ],
+    isFeatured: false,
+    order: 6,
   },
+
   {
     _id: 'p33',
     slug: 'kurogane-wing-safe',

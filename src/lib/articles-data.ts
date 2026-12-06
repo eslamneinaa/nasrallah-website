@@ -1359,7 +1359,7 @@ export const articleSources: ArticleSource[] = [
         {
           ul: [
             'خزنة UCHIDA البيج بقفل رقمي موديل BK-172KE، بوزن 144 كجم وسعر 7,150 ريال.',
-            'خزنة UCHIDA السوداء بقفل رقمي موديل BK-265KE، بوزن 245 كجم وسعر 9,950 ريال.',
+            'خزنة UCHIDA السوداء بقفل رقمي موديل BK-265KE، بوزن 245 كجم وسعر 10,590 ريال.',
             'خزنة SAKURA متعددة الأقفال موديل EFI703 بالبصمة والأرقام والمفتاح، بوزن 375 كجم.',
             'خزنة UCHIDA ببابين موديل E-526، بوزن 550 كجم، للبنوك والمؤسسات.',
             'وخزنة الإيداع UCHIDA موديل PB-ND15 بوزن 136 كجم وسعر 3,990 ريال، وخزانة السجلات UCHIDA موديل UMB4-4K بأربعة أدراج.',
@@ -1427,7 +1427,7 @@ export const articleSources: ArticleSource[] = [
         {
           ul: [
             'The beige UCHIDA BK-172KE with a digital lock, 144 kg, QAR 7,150.',
-            'The black UCHIDA BK-265KE with a digital lock, 245 kg, QAR 9,950.',
+            'The black UCHIDA BK-265KE with a digital lock, 245 kg, QAR 10,590.',
             'The SAKURA EFI703 multi-lock safe with fingerprint, keypad and key, 375 kg.',
             'The UCHIDA E-526 double-door safe, 550 kg, for banks and institutions.',
             'And the UCHIDA PB-ND15 deposit safe, 136 kg, QAR 3,990, and the four-drawer UCHIDA UMB4-4K records cabinet.',

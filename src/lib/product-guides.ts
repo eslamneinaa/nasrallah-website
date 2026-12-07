@@ -91,6 +91,16 @@ export const productGuides: Record<string, Record<Locale, Guide>> = {
       faq: { q: 'Why choose a double-door safe?', a: 'Two doors give a wider opening and more room inside, so the contents of a large safe are easier to see and organise.' },
     },
   },
+  'uchida-digital-safe-bk-30be': {
+    ar: {
+      idealFor: ['المكاتب والمحلات التي تحفظ الملفات والنقود في خزنة واحدة', 'البيوت التي تريد خزنة طويلة بمساحة أرضية صغيرة', 'من يريد قفلًا رقميًا مع مفتاح احتياطي'],
+      faq: { q: 'ما الفرق بينها وبين خزنة UCHIDA موديل BK-265KE؟', a: 'كلتاهما صنع كوريا بتصنيف حريق ساعتين وباللونين البيج والأسود، لكن BK-30BE أطول وأضيق: ارتفاعها 131 سم وعرضها 61 سم، مقابل 122 سم و64 سم في BK-265KE، ووزنها 258 كجم مقابل 245 كجم.' },
+    },
+    en: {
+      idealFor: ['Offices and shops keeping files and cash in one safe', 'Homes that want a tall safe on a small footprint', 'Anyone who wants a digital lock with a backup key'],
+      faq: { q: 'How does it differ from the UCHIDA BK-265KE?', a: 'Both are made in Korea with a 2-hour fire rating, in beige and black, but the BK-30BE is taller and narrower: 131 cm high and 61 cm wide, against 122 cm and 64 cm for the BK-265KE, and it weighs 258 kg against 245 kg.' },
+    },
+  },
   'uchida-double-door-digital-safe': {
     ar: {
       idealFor: ['المكاتب والشركات التي تحفظ ملفات ونقودًا كثيرة', 'البنوك والمؤسسات والجهات الحكومية', 'البيوت الكبيرة التي تريد خزنة رئيسية للعقود والذهب والنقود'],

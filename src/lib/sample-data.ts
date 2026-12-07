@@ -876,7 +876,32 @@ const catalogue: Product[] = [
     ],
     isFeatured: false,
     order: 4,
+  },  {
+    _id: 'p55',
+    slug: 'uchida-digital-safe-bk-30be',
+    name: { en: 'UCHIDA Fire-Resistant Digital Safe, Model BK-30BE', ar: 'خزنة UCHIDA مقاومة للحريق بقفل رقمي موديل BK-30BE' },
+    category: fire,
+    shortDesc: {
+      en: 'A tall UCHIDA steel safe in beige or black, with a covered digital keypad, a key lock and a handle on one panel.',
+      ar: 'خزنة UCHIDA حديدية طويلة باللون البيج أو الأسود، بلوحة أرقام رقمية بغطاء وقفل بمفتاح ومقبض على لوحة واحدة.',
+    },
+    fullDesc: desc(
+      'A tall UCHIDA safe for the office, the shop or the home, made in Korea in beige or black. A digital keypad behind a flip cover, a key lock and a pull handle sit together on one panel, and the door swings on three external hinges. Its height gives room for files, cash and documents in one safe.',
+      'خزنة UCHIDA طويلة للمكتب أو المحل أو البيت، صنع كوريا، باللون البيج أو الأسود. لوحة أرقام رقمية خلف غطاء، وقفل بمفتاح، ومقبض للسحب، كلها على لوحة واحدة، ويدور بابها على ثلاث مفصلات خارجية. وارتفاعها يتسع للملفات والنقود والمستندات في خزنة واحدة.',
+    ),
+    images: [
+      img('uchida-digital-safe-bk-30be-black', 1086, 1448, 'Black UCHIDA safe, model BK-30BE, with a covered digital keypad, a key lock and a handle', 'خزنة UCHIDA سوداء موديل BK-30BE بلوحة أرقام رقمية بغطاء وقفل مفتاح ومقبض'),
+      img('uchida-digital-safe-bk-30be-beige', 1024, 1536, 'Beige UCHIDA safe, model BK-30BE, with a covered digital keypad, a key lock and a handle', 'خزنة UCHIDA بلون البيج موديل BK-30BE بلوحة أرقام رقمية بغطاء وقفل مفتاح ومقبض'),
+    ],
+    specTable: [
+      brand,
+      spec('Lock', 'القفل', 'Digital keypad with flip cover, key and handle', 'لوحة أرقام رقمية بغطاء، ومفتاح ومقبض'),
+      spec('Hinges', 'المفصلات', 'Three external hinges', 'ثلاث مفصلات خارجية'),
+    ],
+    isFeatured: false,
+    order: 4,
   },
+
   {
     _id: 'p53',
     slug: 'uchida-beige-digital-safe',

@@ -201,7 +201,7 @@ const catalogue: Product[] = [
     ],
     specTable: [
       brand,
-      spec('Lock', 'القفل', 'Fingerprint reader and touch keypad', 'قارئ بصمة ولوحة أرقام باللمس'),
+      spec('Lock', 'القفل', 'Fingerprint reader, touch keypad and emergency key', 'قارئ بصمة ولوحة أرقام باللمس، ومفتاح طوارئ'),
       spec('Door designs', 'تصاميم الباب', 'Walnut grain, black & gold marble, white marble, charcoal fluted, cream & navy fluted', 'نقشة خشب الجوز، رخام أسود وذهبي، رخام أبيض، مضلّعة فحمي، مضلّعة كريمي وكحلي'),
     ],
     isFeatured: true,
@@ -1232,7 +1232,7 @@ const catalogue: Product[] = [
     ],
     specTable: [
       brandSpec('SAKURA'),
-      spec('Lock', 'القفل', 'Digital lock with wheel handle', 'قفل رقمي ومقبض دائري'),
+      spec('Lock', 'القفل', 'Digital lock with wheel handle, and emergency key', 'قفل رقمي ومقبض دائري، ومفتاح طوارئ'),
       spec('Finishes', 'التشطيبات', 'Black floral, silver mirror floral', 'أسود بالزهور، مرآة فضية بالزهور'),
     ],
     isFeatured: false,

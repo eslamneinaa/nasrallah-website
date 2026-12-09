@@ -900,7 +900,86 @@ const catalogue: Product[] = [
     ],
     isFeatured: false,
     order: 4,
+  },  {
+    _id: 'p56',
+    slug: 'uchida-safe-k-dial',
+    name: { en: 'UCHIDA Fire-Resistant Combination Dial Safe, Model K-N/K', ar: 'خزنة UCHIDA مقاومة للحريق بقفل رقمي دوّار موديل K-N/K' },
+    category: fire,
+    shortDesc: {
+      en: 'A grey UCHIDA K safe with a combination dial, a key lock and a handle on a brushed steel panel.',
+      ar: 'خزنة UCHIDA من فئة K باللون الرمادي، بقفل رقمي دوّار وقفل بمفتاح ومقبض على لوحة من الستانلس.',
+    },
+    fullDesc: desc(
+      'The UCHIDA K safe with a mechanical lock that needs no battery: a combination dial above a key lock, with a pull handle, on a brushed steel panel down the door. Inside, a shelf and a lockable drawer below keep cash, documents and smaller valuables in order, and the door swings on two external hinges.',
+      'خزنة UCHIDA من فئة K بقفل ميكانيكي لا يحتاج إلى بطارية: قفل رقمي دوّار فوق قفل بمفتاح، مع مقبض للسحب، على لوحة من الستانلس بطول الباب. وفي الداخل رف ودرج سفلي بقفل لترتيب النقود والمستندات والمقتنيات الصغيرة، ويدور الباب على مفصلتين خارجيتين.',
+    ),
+    images: [
+      img('uchida-safe-k-dial-grey', 1126, 1397, 'Grey UCHIDA safe, model K-N/K, with a combination dial, a key lock and a handle', 'خزنة UCHIDA رمادية موديل K-N/K بقفل رقمي دوّار وقفل مفتاح ومقبض'),
+      img('uchida-safe-k-open', 1320, 1192, 'An UCHIDA K safe open, with a shelf and a lockable drawer below', 'خزنة UCHIDA من فئة K مفتوحة، برف ودرج سفلي بقفل'),
+    ],
+    specTable: [
+      brand,
+      spec('Lock', 'القفل', 'Combination dial, key and handle', 'قفل رقمي دوّار ومفتاح ومقبض'),
+      spec('Interior', 'التجهيز الداخلي', 'A shelf and a lockable drawer', 'رف ودرج بقفل'),
+      spec('Hinges', 'المفصلات', 'Two external hinges', 'مفصلتان خارجيتان'),
+    ],
+    isFeatured: false,
+    order: 5,
   },
+  {
+    _id: 'p57',
+    slug: 'uchida-safe-k-one-key',
+    name: { en: 'UCHIDA Fire-Resistant Key-Lock Safe, Model K-ONE KEY', ar: 'خزنة UCHIDA مقاومة للحريق بقفل مفتاح موديل K-ONE KEY' },
+    category: fire,
+    shortDesc: {
+      en: 'A black UCHIDA K safe with a key lock and a handle on a brushed steel panel.',
+      ar: 'خزنة UCHIDA من فئة K باللون الأسود، بقفل مفتاح ومقبض على لوحة من الستانلس.',
+    },
+    fullDesc: desc(
+      'The UCHIDA K safe at its simplest: one key lock and a pull handle on a brushed steel panel down the door, with no code to remember and no battery. Inside, a shelf and a lockable drawer below keep cash, documents and smaller valuables in order, and the door swings on two external hinges.',
+      'خزنة UCHIDA من فئة K في أبسط صورها: قفل واحد بمفتاح ومقبض للسحب على لوحة من الستانلس بطول الباب، بلا رقم سري تتذكرونه ولا بطارية. وفي الداخل رف ودرج سفلي بقفل لترتيب النقود والمستندات والمقتنيات الصغيرة، ويدور الباب على مفصلتين خارجيتين.',
+    ),
+    images: [
+      img('uchida-safe-k-one-key-black', 1108, 1420, 'Black UCHIDA safe, model K-ONE KEY, with a key lock and a handle', 'خزنة UCHIDA سوداء موديل K-ONE KEY بقفل مفتاح ومقبض'),
+      img('uchida-safe-k-open', 1320, 1192, 'An UCHIDA K safe open, with a shelf and a lockable drawer below', 'خزنة UCHIDA من فئة K مفتوحة، برف ودرج سفلي بقفل'),
+    ],
+    specTable: [
+      brand,
+      spec('Lock', 'القفل', 'Key and handle', 'مفتاح ومقبض'),
+      spec('Interior', 'التجهيز الداخلي', 'A shelf and a lockable drawer', 'رف ودرج بقفل'),
+      spec('Hinges', 'المفصلات', 'Two external hinges', 'مفصلتان خارجيتان'),
+    ],
+    isFeatured: false,
+    order: 5,
+  },
+  {
+    _id: 'p58',
+    slug: 'uchida-safe-k-two-key',
+    name: { en: 'UCHIDA Fire-Resistant Two-Key Safe, Model K-TWO KEY', ar: 'خزنة UCHIDA مقاومة للحريق بقفلين بمفتاح موديل K-TWO KEY' },
+    category: fire,
+    shortDesc: {
+      en: 'A UCHIDA K safe in beige or white with two key locks and a handle on a brushed steel panel.',
+      ar: 'خزنة UCHIDA من فئة K باللون البيج أو الأبيض، بقفلين بمفتاح ومقبض على لوحة من الستانلس.',
+    },
+    fullDesc: desc(
+      'The UCHIDA K safe with two key locks, one above the other, and a pull handle on a brushed steel panel down the door, with no code to remember and no battery. Inside, a shelf and a lockable drawer below keep cash, documents and smaller valuables in order, and the door swings on two external hinges.',
+      'خزنة UCHIDA من فئة K بقفلين بمفتاح، أحدهما فوق الآخر، ومقبض للسحب على لوحة من الستانلس بطول الباب، بلا رقم سري تتذكرونه ولا بطارية. وفي الداخل رف ودرج سفلي بقفل لترتيب النقود والمستندات والمقتنيات الصغيرة، ويدور الباب على مفصلتين خارجيتين.',
+    ),
+    images: [
+      img('uchida-safe-k-two-key-beige', 1086, 1448, 'Beige UCHIDA safe, model K-TWO KEY, with two key locks and a handle', 'خزنة UCHIDA بلون البيج موديل K-TWO KEY بقفلين بمفتاح ومقبض'),
+      img('uchida-safe-k-two-key-white', 1107, 1421, 'White UCHIDA safe, model K-TWO KEY, with two key locks and a handle', 'خزنة UCHIDA بيضاء موديل K-TWO KEY بقفلين بمفتاح ومقبض'),
+      img('uchida-safe-k-open', 1320, 1192, 'An UCHIDA K safe open, with a shelf and a lockable drawer below', 'خزنة UCHIDA من فئة K مفتوحة، برف ودرج سفلي بقفل'),
+    ],
+    specTable: [
+      brand,
+      spec('Lock', 'القفل', 'Two key locks and handle', 'قفلان بمفتاح ومقبض'),
+      spec('Interior', 'التجهيز الداخلي', 'A shelf and a lockable drawer', 'رف ودرج بقفل'),
+      spec('Hinges', 'المفصلات', 'Two external hinges', 'مفصلتان خارجيتان'),
+    ],
+    isFeatured: false,
+    order: 5,
+  },
+
 
   {
     _id: 'p53',

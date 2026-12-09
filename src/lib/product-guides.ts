@@ -91,6 +91,18 @@ export const productGuides: Record<string, Record<Locale, Guide>> = {
       faq: { q: 'Why choose a double-door safe?', a: 'Two doors give a wider opening and more room inside, so the contents of a large safe are easier to see and organise.' },
     },
   },
+  'uchida-safe-k-dial': {
+    ar: { idealFor: ['من يفضّل قفلًا ميكانيكيًا لا يحتاج إلى بطارية', 'البيوت والمكاتب التي تريد خزنة متوسطة بتصنيف حريق ساعتين', 'النقود والجوازات والمستندات'], faq: { q: 'ما الفرق بين موديلات K؟', a: 'الخزنة نفسها بالأبعاد 46.3 × 66.5 × 51.2 سم ووزن 100 كجم وتصنيف حريق ساعتين، صنع تايلاند، ويختلف القفل واللون والسعر: K-N/K بقفل رقمي دوّار ومفتاح باللون الرمادي بسعر 1,399 ريال، وK-ONE KEY بقفل مفتاح باللون الأسود بسعر 2,990 ريال، وK-TWO KEY بقفلين بمفتاح باللون البيج أو الأبيض بسعر 3,190 ريال.' } },
+    en: { idealFor: ['Anyone who prefers a mechanical lock that needs no battery', 'Homes and offices that want a mid-size safe with a 2-hour fire rating', 'Cash, passports and documents'], faq: { q: 'How do the K models differ?', a: 'They are the same safe, 46.3 × 66.5 × 51.2 cm, 100 kg, with a 2-hour fire rating and made in Thailand; the lock, colour and price differ: the K-N/K has a combination dial and key, in grey, at QAR 1,399; the K-ONE KEY has a key lock, in black, at QAR 2,990; the K-TWO KEY has two key locks, in beige or white, at QAR 3,190.' } },
+  },
+  'uchida-safe-k-one-key': {
+    ar: { idealFor: ['من يريد خزنة بسيطة بقفل مفتاح فقط', 'البيوت والمحلات الصغيرة', 'المستندات والنقود التي تحتاج حماية من الحريق'], faq: { q: 'ما الفرق بين موديلات K؟', a: 'الخزنة نفسها بالأبعاد 46.3 × 66.5 × 51.2 سم ووزن 100 كجم وتصنيف حريق ساعتين، صنع تايلاند، ويختلف القفل واللون والسعر: K-N/K بقفل رقمي دوّار ومفتاح باللون الرمادي بسعر 1,399 ريال، وK-ONE KEY بقفل مفتاح باللون الأسود بسعر 2,990 ريال، وK-TWO KEY بقفلين بمفتاح باللون البيج أو الأبيض بسعر 3,190 ريال.' } },
+    en: { idealFor: ['Anyone who wants a simple key-only safe', 'Homes and small shops', 'Documents and cash that need protection from fire'], faq: { q: 'How do the K models differ?', a: 'They are the same safe, 46.3 × 66.5 × 51.2 cm, 100 kg, with a 2-hour fire rating and made in Thailand; the lock, colour and price differ: the K-N/K has a combination dial and key, in grey, at QAR 1,399; the K-ONE KEY has a key lock, in black, at QAR 2,990; the K-TWO KEY has two key locks, in beige or white, at QAR 3,190.' } },
+  },
+  'uchida-safe-k-two-key': {
+    ar: { idealFor: ['المكاتب والمحلات التي تحفظ النقود والمستندات', 'من يفضّل أقفالًا ميكانيكية بلا بطارية', 'البيوت التي تريد خزنة متوسطة بتصنيف حريق ساعتين'], faq: { q: 'ما الفرق بين موديلات K؟', a: 'الخزنة نفسها بالأبعاد 46.3 × 66.5 × 51.2 سم ووزن 100 كجم وتصنيف حريق ساعتين، صنع تايلاند، ويختلف القفل واللون والسعر: K-N/K بقفل رقمي دوّار ومفتاح باللون الرمادي بسعر 1,399 ريال، وK-ONE KEY بقفل مفتاح باللون الأسود بسعر 2,990 ريال، وK-TWO KEY بقفلين بمفتاح باللون البيج أو الأبيض بسعر 3,190 ريال.' } },
+    en: { idealFor: ['Offices and shops keeping cash and documents', 'Anyone who prefers mechanical locks with no battery', 'Homes that want a mid-size safe with a 2-hour fire rating'], faq: { q: 'How do the K models differ?', a: 'They are the same safe, 46.3 × 66.5 × 51.2 cm, 100 kg, with a 2-hour fire rating and made in Thailand; the lock, colour and price differ: the K-N/K has a combination dial and key, in grey, at QAR 1,399; the K-ONE KEY has a key lock, in black, at QAR 2,990; the K-TWO KEY has two key locks, in beige or white, at QAR 3,190.' } },
+  },
   'uchida-digital-safe-bk-30be': {
     ar: {
       idealFor: ['المكاتب والمحلات التي تحفظ الملفات والنقود في خزنة واحدة', 'البيوت التي تريد خزنة طويلة بمساحة أرضية صغيرة', 'من يريد قفلًا رقميًا مع مفتاح احتياطي'],

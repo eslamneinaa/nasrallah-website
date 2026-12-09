@@ -1673,6 +1673,212 @@ export const articleSources: ArticleSource[] = [
     links: [{ category: 'jewellery-watch-interiors' }, { category: 'luxury-safes' }, { article: 'travel-jewellery-cases-for-weddings-and-travel' }, { page: 'contact' }],
   },
   {
+    slug: 'two-key-safe-for-shared-use',
+    date: '2026-12-12',
+    title: {
+      ar: 'خزنة بقفلين لا تُفتح إلا بالمفتاحين معًا: أمان إضافي للشركات والمكاتب والاستخدام المشترك',
+      en: 'A Two-Key Safe That Opens Only With Both Keys: Extra Security for Companies and Shared Use',
+    },
+    seoTitle: {
+      ar: 'خزنة بقفلين: أمان إضافي للشركات والمكاتب والاستخدام المشترك',
+      en: 'Two-Key Safe: Extra Security for Companies and Shared Use',
+    },
+    description: {
+      ar: 'خزنة بقفلين لا تُفتح إلا بالمفتاحين معًا: كيف تعمل، ولماذا تناسب الشركات والمكاتب والشركاء والاستخدام المشترك، وكيف توزّعون المفتاحين.',
+      en: 'A two-key safe opens only with both keys together: how it works, why it suits companies, offices, partners and shared use, and how to hand out the keys.',
+    },
+    keywords: {
+      ar: 'خزنة بقفلين، خزنة بمفتاحين، خزنة للاستخدام المشترك، خزنة للشركات، خزنة مكتب بمفتاحين',
+      en: 'two key safe, dual key safe, dual control safe, safe for shared use, office safe Qatar',
+    },
+    body: {
+      ar: [
+        {
+          p: 'في كثير من الشركات والمكاتب لا تكون الخزنة لشخص واحد. يحفظ فيها المحاسب النقد والشيكات، ويحفظ فيها المدير العقود، وقد يتشاركها شريكان في محل أو مشروع. وهنا يظهر سؤال مهم: هل يستطيع شخص واحد أن يفتح الخزنة وحده؟ الخزنة بقفلين تجيب عن هذا السؤال بوضوح: لا.',
+        },
+        { h: 'كيف تعمل الخزنة بقفلين؟' },
+        {
+          p: 'على باب الخزنة قفلان بمفتاح، أحدهما فوق الآخر، ولا يُفتح الباب إلا بالمفتاحين معًا. فإذا كان كل مفتاح مع شخص مختلف، لا تُفتح الخزنة إلا بحضور الاثنين. ولأن القفلين ميكانيكيان، فلا بطارية تنفد، ولا رقم سري يمكن أن يُعرف أو يُنسى.',
+        },
+        { h: 'لماذا هي أمان إضافي؟' },
+        {
+          ul: [
+            'لا يستطيع شخص واحد أن يفتح الخزنة وحده، مهما كانت صلاحياته.',
+            'كل مرة تُفتح فيها الخزنة تكون بعلم شخصين، فيقلّ الخطأ وتقلّ الشكوك.',
+            'ضياع مفتاح واحد أو وصوله إلى يد غيركم لا يكفي لفتح الخزنة.',
+            'تقلّ الخلافات حول من فتح الخزنة ومتى، لأن الفتح لا يتم إلا بالاتفاق.',
+          ],
+        },
+        { h: 'لمن تناسب الخزنة بقفلين؟' },
+        {
+          ul: [
+            'الشركات والمكاتب التي تحفظ النقد والشيكات والعقود الأصلية.',
+            'الشركاء في محل أو مشروع، حين يريد كل شريك أن يطمئن إلى أن الخزنة لا تُفتح دون علمه.',
+            'المكاتب التي تريد أن تفصل صلاحية الفتح بين المحاسب والمدير.',
+            'العائلات التي تحفظ أمانات مشتركة، كأوراق الملكية أو ذهب العائلة.',
+          ],
+        },
+        { h: 'كيف توزّعون المفتاحين؟' },
+        {
+          ul: [
+            'أعطوا كل مفتاح لشخص مختلف، ولا تجمعوا المفتاحين مع الشخص نفسه.',
+            'لا تحفظوا المفتاحين في مكان واحد، ولا تتركوا أيًّا منهما قرب الخزنة أو في قفلها.',
+            'سجّلوا مع من يوجد كل مفتاح، وراجعوا ذلك كلما تغيّر أحد حاملي المفاتيح.',
+            'عند مغادرة أحد حاملي المفاتيح، استلموا منه المفتاح قبل أن يغادر.',
+            'إن كانت لديكم مفاتيح احتياطية، فاحفظوها في مكان آخر بعيد عن الخزنة وعن المفاتيح الأصلية.',
+          ],
+        },
+        { h: 'خزنة UCHIDA موديل K-TWO KEY' },
+        {
+          p: 'خزنة UCHIDA بقفلين بمفتاح لا تُفتح إلا معًا، ومقبض للسحب على لوحة من الستانلس بطول الباب. وفي الداخل رف ودرج سفلي بقفل لترتيب النقود والمستندات. أبعادها الخارجية 46.3 × 66.5 × 51.2 سم (عرض × ارتفاع × عمق)، ووزنها 100 كجم، وتصنيف مقاومتها للحريق ساعتان، وهي صنع تايلاند، باللون البيج أو الأبيض، وسعرها 3,190 ريال قطري. والتوصيل مجاني داخل قطر، ولأن وزنها 100 كجم يخضع توصيلها للتقييد طبقًا للموقع الداخلي للعميل.',
+        },
+        { h: 'مقارنة بباقي موديلات K' },
+        {
+          p: 'الخزنة نفسها متوفرة بقفل مختلف: موديل K-ONE KEY بقفل مفتاح واحد باللون الأسود بسعر 2,990 ريال، وموديل K-N/K بقفل رقمي دوّار ومفتاح باللون الرمادي بسعر 1,399 ريال. وكلها بالأبعاد والوزن وتصنيف الحريق نفسها، فالاختيار بينها اختيار لطريقة الفتح التي تناسب من سيستخدم الخزنة.',
+        },
+        { h: 'ماذا لو ضاع أحد المفتاحين؟' },
+        {
+          p: 'لا تحاولوا فتح الخزنة بالقوة، فذلك قد يتلف القفل والباب. تواصلوا معنا أولًا. وإن بقيت الخزنة مقفلة، نقدّم خدمة فتح الخزائن المقفولة بعد استيفاء اشتراطات وزارة الداخلية.',
+        },
+        { h: 'لماذا مقاومة للحريق أيضًا؟' },
+        {
+          p: 'الشركات تحفظ في الخزنة نفسها عقودًا وشيكات ومستندات لا يمكن تعويضها. القفلان يحميان من أن تُفتح الخزنة دون علم الطرفين، وتصنيف الساعتين يحمي ما بداخلها من حرارة الحريق طوال المدة المصنّفة. وبهذا تجمع الخزنة الحمايتين معًا: من الفتح، ومن النار.',
+        },
+        { h: 'أين توضع الخزنة في المكتب؟' },
+        {
+          ul: [
+            'في غرفة لا يدخلها الزبائن والزوار.',
+            'على أرضية تتحمل وزنها، فالخزنة تزن 100 كجم.',
+            'في مكان يسهل أن يجتمع عنده حاملا المفتاحين متى احتاجا إلى فتحها.',
+            'مع مسافة كافية أمامها لفتح الباب بالكامل وسحب الدرج.',
+          ],
+        },
+        { h: 'نصائح للاستخدام اليومي' },
+        {
+          ul: [
+            'حدّدوا أوقاتًا ثابتة لفتح الخزنة، مثل بداية الدوام ونهايته، حتى لا يُطلب حاملا المفتاحين في كل وقت.',
+            'دوّنوا ما يدخل الخزنة وما يخرج منها في سجل يوقّع عليه الاثنان.',
+            'تأكدوا بعد كل استعمال أن الباب أُغلق وأن المفتاحين سُحبا من القفلين.',
+          ],
+        },
+        {
+          p: 'وللشركات التي لديها أكثر من فرع، نجهّز عرض سعر واحدًا لعدة خزائن بقفلين، مع التوصيل داخل قطر.',
+        },
+        {
+          p: 'ولأن القفلين ميكانيكيان، تعمل الخزنة دون كهرباء أو بطاريات، وهذا يريح المكاتب التي تُغلق فترات طويلة في الإجازات ثم تعود إلى خزنتها كما تركتها.',
+        },
+        { h: 'جرّبوها في المعرض' },
+        {
+          p: 'تفضّلوا بزيارة معرضنا في سوق العين على طريق سلوى بالدوحة لتجربة القفلين بأنفسكم، أو اطلبوا عرض سعر لعدة خزائن لفروعكم ومكاتبكم.',
+        },
+      ],
+      en: [
+        {
+          p: 'In many companies and offices the safe does not belong to one person. The accountant keeps cash and cheques in it, the manager keeps contracts, and two partners may share it in a shop or a venture. That raises an important question: can one person open the safe alone? A two-key safe answers it clearly: no.',
+        },
+        { h: 'How does a two-key safe work?' },
+        {
+          p: 'The door has two key locks, one above the other, and it opens only with both keys together. If each key is held by a different person, the safe opens only when both are there. And because both locks are mechanical, there is no battery to run flat and no code to be learned or forgotten.',
+        },
+        { h: 'Why is it extra security?' },
+        {
+          ul: [
+            'No one person can open the safe alone, whatever their role.',
+            'Every opening happens with two people aware of it, which means fewer mistakes and fewer doubts.',
+            'One lost key, or one key in the wrong hands, is not enough to open the safe.',
+            'There are fewer disputes over who opened the safe and when, because it opens only by agreement.',
+          ],
+        },
+        { h: 'Who is a two-key safe for?' },
+        {
+          ul: [
+            'Companies and offices keeping cash, cheques and original contracts.',
+            'Partners in a shop or venture, where each wants to know the safe cannot be opened without them.',
+            'Offices that want to split the right to open the safe between the accountant and the manager.',
+            'Families keeping shared valuables, such as property papers or family gold.',
+          ],
+        },
+        { h: 'How to hand out the keys' },
+        {
+          ul: [
+            'Give each key to a different person; never let one person hold both.',
+            'Do not keep the two keys in one place, and never leave either near the safe or in its lock.',
+            'Record who holds each key, and review it whenever a key holder changes.',
+            'When a key holder leaves, collect the key before they go.',
+            'If you have spare keys, keep them somewhere else, away from the safe and from the main keys.',
+          ],
+        },
+        { h: 'The UCHIDA K-TWO KEY' },
+        {
+          p: 'An UCHIDA safe with two key locks that open only together, and a pull handle on a brushed steel panel down the door. Inside, a shelf and a lockable drawer keep cash and documents in order. It measures 46.3 × 66.5 × 51.2 cm outside (W × H × D), weighs 100 kg, has a 2-hour fire rating, is made in Thailand, comes in beige or white, and costs QAR 3,190. Delivery within Qatar is free; at 100 kg, it is subject to restrictions depending on access at the customer’s site.',
+        },
+        { h: 'How it compares with the other K models' },
+        {
+          p: 'The same safe comes with other locks: the K-ONE KEY with one key lock, in black, at QAR 2,990, and the K-N/K with a combination dial and key, in grey, at QAR 1,399. All share the same size, weight and fire rating, so choosing between them is choosing how the people who use the safe will open it.',
+        },
+        { h: 'What if one key is lost?' },
+        {
+          p: 'Do not try to force the safe open; that can damage the lock and the door. Contact us first. If the safe stays locked, we open locked safes once the Ministry of Interior’s requirements are met.',
+        },
+        { h: 'Why fire-resistant too?' },
+        {
+          p: 'Companies keep contracts, cheques and documents that cannot be replaced in the same safe. The two locks stop it being opened without both people knowing, and the 2-hour rating protects what is inside from the heat of a fire for the rated time. So the safe brings both protections together: against opening, and against fire.',
+        },
+        { h: 'Where should the safe go in the office?' },
+        {
+          ul: [
+            'In a room that customers and visitors do not enter.',
+            'On a floor that can bear it, as the safe weighs 100 kg.',
+            'Somewhere both key holders can easily meet when they need to open it.',
+            'With enough room in front to open the door fully and pull out the drawer.',
+          ],
+        },
+        { h: 'Everyday tips' },
+        {
+          ul: [
+            'Set fixed times for opening the safe, such as the start and end of the working day, so the key holders are not called on at any hour.',
+            'Record what goes in and out of the safe in a log that both sign.',
+            'After every use, check that the door is shut and both keys are out of the locks.',
+          ],
+        },
+        {
+          p: 'For companies with several branches, we prepare one quotation for several two-key safes, with delivery within Qatar.',
+        },
+        {
+          p: 'Because both locks are mechanical, the safe works with no power or batteries, which suits offices that close for long holidays and come back to the safe just as they left it.',
+        },
+        { h: 'Try it at the showroom' },
+        {
+          p: 'Visit our showroom in Souq Al Ein on Salwa Road, Doha, to try the two locks yourself, or ask for a quotation for several safes for your branches and offices.',
+        },
+      ],
+    },
+    faq: {
+      ar: [
+        {
+          q: 'هل يمكن فتح الخزنة بقفلين بمفتاح واحد؟',
+          a: 'لا. لا تُفتح الخزنة إلا بالمفتاحين معًا، ولهذا يمكن أن يحمل كل مفتاح شخص مختلف.',
+        },
+        {
+          q: 'هل تحتاج الخزنة بقفلين إلى بطارية؟',
+          a: 'لا. القفلان ميكانيكيان بمفتاح، فلا بطارية ولا رقم سري.',
+        },
+      ],
+      en: [
+        {
+          q: 'Can a two-key safe be opened with one key?',
+          a: 'No. It opens only with both keys together, which is why each key can be held by a different person.',
+        },
+        {
+          q: 'Does a two-key safe need a battery?',
+          a: 'No. Both locks are mechanical key locks, with no battery and no code.',
+        },
+      ],
+    },
+    products: ['uchida-safe-k-two-key', 'uchida-safe-k-one-key', 'uchida-safe-k-dial'],
+    links: [{ category: 'fire-resistant-safes' }, { article: 'fingerprint-vs-keypad-vs-key-safe-lock' }, { article: 'opening-a-locked-safe-in-qatar' }, { page: 'request-quote' }],
+  },
+  {
     slug: 'upper-floor-safe-delivery',
     date: '2026-12-14',
     title: {
@@ -2056,6 +2262,214 @@ export const articleSources: ArticleSource[] = [
     },
     products: ['travel-jewellery-cases', 'jewellery-display-drawers', 'uchida-fire-resistant-jewellery-and-watch-safe', 'marble-interior-jewellery-safe'],
     links: [{ category: 'jewellery-watch-interiors' }, { category: 'hotel-safes' }, { article: 'jewellery-and-watch-safes' }],
+  },
+  {
+    slug: 'one-key-safe',
+    date: '2026-12-21',
+    title: {
+      ar: 'خزنة بمفتاح واحد: متى تكفي، وكيف تحمون مفتاحها؟',
+      en: 'A One-Key Safe: When It Is Enough, and How to Look After the Key',
+    },
+    description: {
+      ar: 'خزنة بقفل مفتاح واحد: بسيطة بلا رقم سري ولا بطارية. متى تكفي للبيت والمحل، وكيف تحمون المفتاح، ومتى تحتاجون قفلًا رقميًا أو مفتاحين.',
+      en: 'A one-key safe is simple, with no code and no battery. When it is enough for a home or shop, how to protect the key, and when you need a keypad or two keys.',
+    },
+    keywords: {
+      ar: 'خزنة بمفتاح، خزنة بقفل مفتاح، خزنة مفتاح واحد، خزنة بدون رقم سري، خزنة بدون بطارية',
+      en: 'key lock safe, one key safe, safe without code, safe without battery, key safe Qatar',
+    },
+    body: {
+      ar: [
+        {
+          p: 'ليس كل من يشتري خزنة يريد رقمًا سريًا يتذكّره أو بصمة يسجّلها. كثيرون يفضّلون الطريقة الأبسط: مفتاح يُدار فيُفتح الباب. والخزنة بمفتاح واحد ليست خيارًا قديمًا أو أقل أمانًا بالضرورة، بل هي الأنسب في مواقف كثيرة، بشرط أن تعرفوا متى تكفي وكيف تحمون مفتاحها.',
+        },
+        { h: 'مزايا القفل بالمفتاح' },
+        {
+          ul: [
+            'لا يحتاج إلى بطارية، فلا تتوقف الخزنة لأن البطارية نفدت.',
+            'لا رقم سري يُنسى أو يعرفه غيركم بالنظر.',
+            'استعمال سهل لكل أفراد البيت، ومنهم كبار السن.',
+            'القفل بالمفتاح من أبسط الأقفال وأكثرها اعتمادية، فليس فيه ما يتعطل من إلكترونيات.',
+          ],
+        },
+        { h: 'متى تكفي خزنة بمفتاح واحد؟' },
+        {
+          ul: [
+            'حين يستخدم الخزنة شخص واحد يحمل مفتاحها.',
+            'للبيت، لحفظ الجوازات والعقود والذهب والنقود.',
+            'للمحل الصغير الذي يملك صاحبه وحده مفتاح الخزنة.',
+            'لمن لا يرتاح إلى الأقفال الإلكترونية والأرقام السرية.',
+          ],
+        },
+        { h: 'ومتى تحتاجون شيئًا آخر؟' },
+        {
+          ul: [
+            'إذا كان أكثر من شخص يفتح الخزنة، فالقفل الرقمي أنسب لأن الرقم السري يُغيَّر بسهولة عند تغيّر الموظفين.',
+            'إذا أردتم ألا تُفتح الخزنة إلا بحضور شخصين، فاختاروا خزنة بقفلين لا تُفتح إلا بالمفتاحين معًا.',
+            'إذا كنتم تفتحون الخزنة مرات كثيرة في اليوم، فقفل البصمة أسرع.',
+          ],
+        },
+        { h: 'كيف تحمون مفتاح الخزنة؟' },
+        {
+          ul: [
+            'لا تحفظوا المفتاح قرب الخزنة، ولا تتركوه في قفلها.',
+            'لا تكتبوا على المفتاح ما يدل على أنه مفتاح خزنة.',
+            'احفظوا المفتاح الاحتياطي، إن وُجد، في مكان آخر بعيد عن المفتاح الأصلي وعن الخزنة.',
+            'أخبروا شخصًا تثقون به بمكان المفتاح الاحتياطي، حتى لا يضيع الوصول إلى الخزنة إن غبتم.',
+          ],
+        },
+        { h: 'خزائن بمفتاح واحد لدينا' },
+        {
+          p: 'خزنة UCHIDA موديل K-ONE KEY باللون الأسود: قفل واحد بمفتاح ومقبض للسحب على لوحة من الستانلس، وفي الداخل رف ودرج سفلي بقفل. أبعادها الخارجية 46.3 × 66.5 × 51.2 سم (عرض × ارتفاع × عمق)، ووزنها 100 كجم، وتصنيف مقاومتها للحريق ساعتان، وهي صنع تايلاند، وسعرها 2,990 ريال قطري. والتوصيل مجاني داخل قطر، ولأن وزنها 100 كجم يخضع توصيلها للتقييد طبقًا للموقع الداخلي للعميل.',
+        },
+        {
+          p: 'ولمن يريد خزنة صغيرة بمفتاح لخزانة الملابس أو غرفة الفندق، هناك خزنة UCHIDA الفندقية موديل HS-23K1 بقفل مفتاح، بأبعاد 44.4 × 24.3 × 35.2 سم ووزن 23 كجم وتصنيف حريق ساعة، وسعرها 1,150 ريال قطري.',
+        },
+        {
+          p: 'وقبل الشراء، فكّروا فيمن سيحمل المفتاح، ومن سيحمل المفتاح الاحتياطي، وأين سيُحفظ كل منهما، فهذه الأسئلة أهم من شكل الخزنة نفسها. وإن كنتم تفضّلون المفتاح لكن تريدون طبقة أمان إضافية، فموديل K-TWO KEY بقفلين لا يُفتحان إلا معًا.',
+        },
+        { h: 'مفتاح واحد أم مفتاحان أم قفل دوّار؟' },
+        {
+          p: 'خزنة K نفسها متوفرة بثلاثة أقفال: مفتاح واحد في موديل K-ONE KEY بسعر 2,990 ريال، وقفلان لا يُفتحان إلا معًا في موديل K-TWO KEY بسعر 3,190 ريال، وقفل رقمي دوّار ومفتاح في موديل K-N/K بسعر 1,399 ريال. الأبعاد والوزن وتصنيف الحريق واحدة، والفرق في طريقة الفتح ومن يملكها.',
+        },
+        { h: 'لماذا يهم تصنيف الحريق مع القفل بالمفتاح؟' },
+        {
+          p: 'القفل يمنع فتح الخزنة، لكن الحريق خطر آخر لا يوقفه أي قفل. ولهذا فإن خزنة بمفتاح واحد ومقاومة للحريق، مثل K-ONE KEY بتصنيف ساعتين، تحمي الجوازات والعقود والنقود من السرقة ومن حرارة الحريق معًا.',
+        },
+        { h: 'أين تضعون الخزنة في البيت؟' },
+        {
+          ul: [
+            'في غرفة النوم أو داخل خزانة الملابس، بعيدًا عن أعين الضيوف والعمال.',
+            'على أرضية أو رف يتحمل وزنها، فوزن K-ONE KEY 100 كجم.',
+            'مع مسافة كافية لفتح الباب بالكامل وسحب الدرج.',
+          ],
+        },
+        { h: 'العناية بالقفل والمفتاح' },
+        {
+          ul: [
+            'أديروا المفتاح بهدوء وبالاتجاه الصحيح، وإن أصبح صعب الدوران فلا تضغطوا عليه بقوة، وتواصلوا معنا.',
+            'أبقوا المفتاح نظيفًا وجافًا، ولا تستعملوه لغير الخزنة.',
+          ],
+        },
+        {
+          p: 'وفي البيوت التي فيها أطفال، يفضّل بعض العملاء القفل الرقمي أو البصمة، لأن المفتاح قد يُعثر عليه. فإن اخترتم المفتاح، فاحفظوه في مكان لا يصل إليه الأطفال.',
+        },
+        { h: 'إذا ضاع المفتاح' },
+        {
+          p: 'جرّبوا المفتاح الاحتياطي أولًا. وإن لم يكن لديكم مفتاح آخر وبقيت الخزنة مقفلة، نقدّم خدمة فتح الخزائن المقفولة بعد استيفاء اشتراطات وزارة الداخلية. ولا تحاولوا فتحها بالقوة، فقد يتلف القفل والباب.',
+        },
+        {
+          p: 'شاهدوا خزائن المفتاح في معرضنا بسوق العين على طريق سلوى بالدوحة، أو اسألونا على واتساب عن الخزنة المناسبة لما تحفظونه.',
+        },
+      ],
+      en: [
+        {
+          p: 'Not everyone who buys a safe wants a code to remember or a fingerprint to enrol. Many prefer the simplest way: a key that turns and opens the door. A one-key safe is not an outdated or necessarily less secure choice; in many situations it is the right one, as long as you know when it is enough and how to protect its key.',
+        },
+        { h: 'The advantages of a key lock' },
+        {
+          ul: [
+            'No battery, so the safe never stops because a battery ran out.',
+            'No code to forget, or for someone else to learn by watching.',
+            'Easy for everyone in the house to use, older family members included.',
+            'A key lock is one of the simplest and most dependable locks, with no electronics to fail.',
+          ],
+        },
+        { h: 'When is a one-key safe enough?' },
+        {
+          ul: [
+            'When one person uses the safe and holds its key.',
+            'At home, for passports, contracts, gold and cash.',
+            'In a small shop where only the owner holds the safe key.',
+            'For anyone uncomfortable with electronic locks and codes.',
+          ],
+        },
+        { h: 'And when do you need something else?' },
+        {
+          ul: [
+            'If several people open the safe, a keypad suits better, because the code is easy to change when staff change.',
+            'If the safe should open only with two people present, choose a two-key safe that opens only with both keys together.',
+            'If you open the safe many times a day, a fingerprint lock is quicker.',
+          ],
+        },
+        { h: 'How to protect the safe key' },
+        {
+          ul: [
+            'Do not keep the key near the safe, and never leave it in the lock.',
+            'Do not mark the key in any way that shows it opens a safe.',
+            'Keep any spare key somewhere else, away from the main key and from the safe.',
+            'Tell someone you trust where the spare key is, so access to the safe is not lost if you are away.',
+          ],
+        },
+        { h: 'Our one-key safes' },
+        {
+          p: 'The black UCHIDA K-ONE KEY: one key lock and a pull handle on a brushed steel panel, with a shelf and a lockable drawer inside. It measures 46.3 × 66.5 × 51.2 cm outside (W × H × D), weighs 100 kg, has a 2-hour fire rating, is made in Thailand, and costs QAR 2,990. Delivery within Qatar is free; at 100 kg, it is subject to restrictions depending on access at the customer’s site.',
+        },
+        {
+          p: 'For a small key safe for a wardrobe or a hotel room, there is the UCHIDA HS-23K1 hotel safe with a key lock, 44.4 × 24.3 × 35.2 cm, 23 kg, with a 1-hour fire rating, at QAR 1,150.',
+        },
+        {
+          p: 'Before buying, think about who will hold the key, who will hold the spare, and where each will be kept; these questions matter more than the look of the safe. If you prefer a key but want an extra layer of security, the K-TWO KEY has two locks that open only together.',
+        },
+        { h: 'One key, two keys or a combination dial?' },
+        {
+          p: 'The same K safe comes with three locks: one key on the K-ONE KEY at QAR 2,990, two locks that open only together on the K-TWO KEY at QAR 3,190, and a combination dial with a key on the K-N/K at QAR 1,399. Size, weight and fire rating are the same; the difference is how the safe opens, and who can open it.',
+        },
+        { h: 'Why the fire rating matters with a key lock' },
+        {
+          p: 'A lock stops the safe being opened, but fire is another danger that no lock stops. So a one-key safe that is also fire-resistant, like the K-ONE KEY with its 2-hour rating, protects passports, contracts and cash from theft and from the heat of a fire.',
+        },
+        { h: 'Where to put the safe at home' },
+        {
+          ul: [
+            'In the bedroom or inside a wardrobe, out of sight of guests and workers.',
+            'On a floor or shelf that can bear it: the K-ONE KEY weighs 100 kg.',
+            'With enough room to open the door fully and pull out the drawer.',
+          ],
+        },
+        { h: 'Caring for the lock and key' },
+        {
+          ul: [
+            'Turn the key gently; if it becomes hard to turn, do not force it, and contact us.',
+            'Keep the key clean and dry, and do not use it for anything but the safe.',
+          ],
+        },
+        {
+          p: 'In homes with children, some customers prefer a keypad or fingerprint lock, because a key can be found. If you choose a key, keep it where children cannot reach it.',
+        },
+        { h: 'If the key is lost' },
+        {
+          p: 'Try the spare key first. If you have no other key and the safe stays locked, we open locked safes once the Ministry of Interior’s requirements are met. Do not try to force it open, as that can damage the lock and the door.',
+        },
+        {
+          p: 'See our key safes at the showroom in Souq Al Ein on Salwa Road, Doha, or ask us on WhatsApp which safe suits what you keep.',
+        },
+      ],
+    },
+    faq: {
+      ar: [
+        {
+          q: 'هل الخزنة بمفتاح واحد آمنة؟',
+          a: 'أمانها في متانة الخزنة ومقاومتها للحريق وفي حفظ مفتاحها بعيدًا عنها. فموديل K-ONE KEY مثلًا مصنّف لمقاومة الحريق لمدة ساعتين، ومفتاحه لا يحتاج إلى بطارية.',
+        },
+        {
+          q: 'ماذا أفعل إذا ضاع مفتاح الخزنة؟',
+          a: 'استعملوا المفتاح الاحتياطي إن وُجد. وإن بقيت الخزنة مقفلة، نقدّم خدمة فتح الخزائن المقفولة بعد استيفاء اشتراطات وزارة الداخلية.',
+        },
+      ],
+      en: [
+        {
+          q: 'Is a one-key safe secure?',
+          a: 'Its security lies in a strong body, its fire rating and keeping the key away from it. The K-ONE KEY, for example, has a 2-hour fire rating, and its key lock needs no battery.',
+        },
+        {
+          q: 'What should I do if I lose the safe key?',
+          a: 'Use the spare key if you have one. If the safe stays locked, we open locked safes once the Ministry of Interior’s requirements are met.',
+        },
+      ],
+    },
+    products: ['uchida-safe-k-one-key', 'uchida-key-hotel-safe', 'uchida-safe-k-two-key', 'uchida-safe-k-dial'],
+    links: [{ article: 'two-key-safe-for-shared-use' }, { article: 'lost-all-safe-keys' }, { article: 'fingerprint-vs-keypad-vs-key-safe-lock' }, { category: 'fire-resistant-safes' }],
   },
   {
     slug: 'steel-cupboard-or-safe',

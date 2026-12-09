@@ -915,7 +915,6 @@ const catalogue: Product[] = [
     ),
     images: [
       img('uchida-safe-k-dial-grey', 1126, 1397, 'Grey UCHIDA safe, model K-N/K, with a combination dial, a key lock and a handle', 'خزنة UCHIDA رمادية موديل K-N/K بقفل رقمي دوّار وقفل مفتاح ومقبض'),
-      img('uchida-safe-k-open', 1320, 1192, 'An UCHIDA K safe open, with a shelf and a lockable drawer below', 'خزنة UCHIDA من فئة K مفتوحة، برف ودرج سفلي بقفل'),
     ],
     specTable: [
       brand,
@@ -958,21 +957,20 @@ const catalogue: Product[] = [
     name: { en: 'UCHIDA Fire-Resistant Two-Key Safe, Model K-TWO KEY', ar: 'خزنة UCHIDA مقاومة للحريق بقفلين بمفتاح موديل K-TWO KEY' },
     category: fire,
     shortDesc: {
-      en: 'A UCHIDA K safe in beige or white with two key locks and a handle on a brushed steel panel.',
-      ar: 'خزنة UCHIDA من فئة K باللون البيج أو الأبيض، بقفلين بمفتاح ومقبض على لوحة من الستانلس.',
+      en: 'A UCHIDA K safe in beige or white with two key locks that open only together, and a handle on a brushed steel panel.',
+      ar: 'خزنة UCHIDA من فئة K باللون البيج أو الأبيض، بقفلين بمفتاح لا تُفتح إلا بالمفتاحين معًا، ومقبض على لوحة من الستانلس.',
     },
     fullDesc: desc(
-      'The UCHIDA K safe with two key locks, one above the other, and a pull handle on a brushed steel panel down the door, with no code to remember and no battery. Inside, a shelf and a lockable drawer below keep cash, documents and smaller valuables in order, and the door swings on two external hinges.',
-      'خزنة UCHIDA من فئة K بقفلين بمفتاح، أحدهما فوق الآخر، ومقبض للسحب على لوحة من الستانلس بطول الباب، بلا رقم سري تتذكرونه ولا بطارية. وفي الداخل رف ودرج سفلي بقفل لترتيب النقود والمستندات والمقتنيات الصغيرة، ويدور الباب على مفصلتين خارجيتين.',
+      'The UCHIDA K safe with two key locks, one above the other, and a pull handle on a brushed steel panel down the door. Both keys are needed together to open it, so the two keys can be held by two people and the safe opens only when both are there: extra security for shared use, companies and offices. Inside, a shelf and a lockable drawer below keep cash, documents and smaller valuables in order, and the door swings on two external hinges.',
+      'خزنة UCHIDA من فئة K بقفلين بمفتاح، أحدهما فوق الآخر، ومقبض للسحب على لوحة من الستانلس بطول الباب. ولا تُفتح إلا بالمفتاحين معًا، فيحمل كل مفتاح شخص مختلف ولا تُفتح الخزنة إلا بحضورهما: أمان إضافي للاستخدام المشترك وللشركات والمكاتب. وفي الداخل رف ودرج سفلي بقفل لترتيب النقود والمستندات والمقتنيات الصغيرة، ويدور الباب على مفصلتين خارجيتين.',
     ),
     images: [
       img('uchida-safe-k-two-key-beige', 1086, 1448, 'Beige UCHIDA safe, model K-TWO KEY, with two key locks and a handle', 'خزنة UCHIDA بلون البيج موديل K-TWO KEY بقفلين بمفتاح ومقبض'),
       img('uchida-safe-k-two-key-white', 1107, 1421, 'White UCHIDA safe, model K-TWO KEY, with two key locks and a handle', 'خزنة UCHIDA بيضاء موديل K-TWO KEY بقفلين بمفتاح ومقبض'),
-      img('uchida-safe-k-open', 1320, 1192, 'An UCHIDA K safe open, with a shelf and a lockable drawer below', 'خزنة UCHIDA من فئة K مفتوحة، برف ودرج سفلي بقفل'),
     ],
     specTable: [
       brand,
-      spec('Lock', 'القفل', 'Two key locks and handle', 'قفلان بمفتاح ومقبض'),
+      spec('Lock', 'القفل', 'Two key locks, both needed to open, and handle', 'قفلان بمفتاح يُفتحان معًا، ومقبض'),
       spec('Interior', 'التجهيز الداخلي', 'A shelf and a lockable drawer', 'رف ودرج بقفل'),
       spec('Hinges', 'المفصلات', 'Two external hinges', 'مفصلتان خارجيتان'),
     ],

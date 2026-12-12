@@ -2,6 +2,7 @@ import { defineQuery } from 'next-sanity'
 
 const productProjection = /* groq */ `
   _id,
+  _updatedAt,
   "slug": slug.current,
   "name": { "en": name_en, "ar": name_ar },
   "category": category->{

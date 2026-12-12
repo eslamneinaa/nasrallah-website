@@ -36,6 +36,8 @@ export type ProductVideo = {
 
 export type Product = {
   _id: string
+  /** When the product was last edited in Sanity (absent for the bundled catalogue). */
+  _updatedAt?: string
   slug: string
   name: Localized
   /** Page title for Google when it should differ from the name (phrased as people search). */

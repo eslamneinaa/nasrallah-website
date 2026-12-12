@@ -34,7 +34,10 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
+      # The whole history, so the sitemap's lastmod is each page's real last change (src/lib/lastmod.ts).
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       # GitHub pauses scheduled workflows in public repos after 60 days without
       # activity; re-enabling the workflow resets that timer, so the articles

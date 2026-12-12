@@ -2,18 +2,13 @@ import type { MetadataRoute } from 'next'
 import { siteConfig } from '@/config/site'
 import { href, locales } from '@/i18n/config'
 import { getArticles } from '@/lib/articles'
-import { brandPages } from '@/lib/brands'
+import { brandPages, brandProducts } from '@/lib/brands'
 import { categoryContent, collections } from '@/lib/category-content'
-import { articleLastmod, brandLastmod, categoryLastmod, fileDate, pageLastmod, productLastmod, videoLastmod } from '@/lib/lastmod'
+import { articleLastmod, brandLastmod, categoryLastmod, pageLastmod, productLastmod, videoLastmod } from '@/lib/lastmod'
 import { getCatalog } from '@/lib/sanity/api'
 import { durationSeconds, showcaseVideos } from '@/lib/videos'
 
 export const dynamic = 'force-static'
-
-const latestDate = (dates: (Date | undefined)[]) => {
-  const valid = dates.filter((d): d is Date => !!d)
-  return valid.length ? new Date(Math.max(...valid.map((d) => d.getTime()))) : undefined
-}
 
 const staticPaths = ['/', 'about', 'products', 'videos', 'business-supply', 'request-quote', 'contact', 'safe-buying-guide', 'articles', 'privacy-policy']
 
@@ -35,24 +30,28 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ])
   // Each video's own page carries its video sitemap entry.
   const videoOf = new Map(showcaseVideos.map((v) => [`videos/${v.id}`, v]))
-  // The real last change of each page (see lib/lastmod): articles by their date,
-  // products and categories by their own data, the rest by their page file.
-  const lastModified = (path: string) =>
+  // The real last change of each page (see lib/lastmod), never the build time.
+  const productDate = new Map(products.map((p) => [p.slug, productLastmod(p.slug, p._updatedAt)]))
+  const datesOf = (slugs: string[]) => slugs.map((s) => productDate.get(s))
+  const listedIn = (slug: string) =>
+    collections[slug] ? collections[slug].products : products.filter((p) => p.category?.slug === slug).map((p) => p.slug)
+  const lastModified = (path: string): Date | undefined =>
     published.get(path) ??
     (path.startsWith('products/')
-      ? productLastmod(path.slice(9))
+      ? productDate.get(path.slice(9))
       : path.startsWith('categories/')
-        ? categoryLastmod(path.slice(11))
+        ? categoryLastmod(path.slice(11), datesOf(listedIn(path.slice(11))))
         : path.startsWith('brands/')
-          ? brandLastmod(path.slice(7))
-          : path === 'business-supply'
-            ? (latestDate([fileDate('src/lib/business-supply.ts'), pageLastmod(path)]) ?? pageLastmod(path))
-            : pageLastmod(path))
+          ? (() => {
+              const brand = brandPages.find((b) => b.slug === path.slice(7))
+              return brand && brandLastmod(brand.slug, datesOf(brandProducts(brand, products).map((p) => p.slug)))
+            })()
+          : pageLastmod(path))
 
   return paths.flatMap((path) =>
     locales.map((locale) => ({
       url: siteConfig.url + href(locale, path),
-      lastModified: lastModified(path),
+      ...((date) => (date ? { lastModified: date } : {}))(lastModified(path)),
       changeFrequency: path.startsWith('products/') ? ('weekly' as const) : ('monthly' as const),
       priority: path === '/' ? 1 : path.startsWith('categories') || path.startsWith('brands') ? 0.9 : path.startsWith('products') ? 0.8 : 0.6,
       alternates: {

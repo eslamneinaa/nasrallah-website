@@ -876,7 +876,8 @@ const catalogue: Product[] = [
     ],
     isFeatured: false,
     order: 4,
-  },  {
+  },
+  {
     _id: 'p55',
     slug: 'uchida-digital-safe-bk-30be',
     name: { en: 'UCHIDA Fire-Resistant Digital Safe, Model BK-30BE', ar: 'خزنة UCHIDA مقاومة للحريق بقفل رقمي موديل BK-30BE' },
@@ -900,7 +901,8 @@ const catalogue: Product[] = [
     ],
     isFeatured: false,
     order: 4,
-  },  {
+  },
+  {
     _id: 'p56',
     slug: 'uchida-safe-k-dial',
     name: { en: 'UCHIDA Fire-Resistant Combination Dial Safe, Model K-N/K', ar: 'خزنة UCHIDA مقاومة للحريق بقفل رقمي دوّار موديل K-N/K' },
@@ -1063,7 +1065,8 @@ const catalogue: Product[] = [
     ],
     isFeatured: false,
     order: 6,
-  },  {
+  },
+  {
     _id: 'p54',
     slug: 'uchida-double-door-digital-safe',
     name: { en: 'UCHIDA Fire-Resistant Double-Door Digital Safe, Model PB-410', ar: 'خزنة UCHIDA مقاومة للحريق ببابين وقفل رقمي موديل PB-410' },

@@ -208,6 +208,13 @@ export default async function HomePage({ params }: LocaleParams) {
               <Link href={categoryHref(locale, 'jewellery-watch-interiors')} className="btn-gold mt-10">
                 {dict.interiors.cta}
               </Link>
+              <Link
+                href={href(locale, 'products/watch-winder-safe')}
+                className="mt-6 flex items-center gap-2 text-gold-300 underline decoration-gold-500/50 underline-offset-4 hover:decoration-gold-300"
+              >
+                {dict.interiors.winder}
+                <ArrowUpRight className="h-4 w-4 rtl:-scale-x-100" strokeWidth={1.5} aria-hidden="true" />
+              </Link>
             </Reveal>
           </div>
           <Stagger className="grid grid-cols-2 gap-4 sm:gap-5 lg:col-span-7">

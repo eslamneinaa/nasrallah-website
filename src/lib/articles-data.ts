@@ -289,23 +289,25 @@ export const articleSources: ArticleSource[] = [
   {
     slug: 'safe-prices-in-qatar',
     date: '2026-11-17',
+    updated: '2026-12-13',
     title: {
-      ar: 'أسعار الخزائن والتجوري في قطر: ما الذي يحدد سعر الخزنة؟',
-      en: 'Safe Prices in Qatar: What Decides the Price of a Safe?',
+      ar: 'أسعار الخزن في قطر 2026: ما الذي يحدد سعر الخزنة والتجوري؟',
+      en: 'Safe Prices in Qatar 2026: What Decides the Price of a Safe?',
     },
     description: {
       ar: 'لماذا تختلف أسعار الخزائن والتجوري في قطر؟ المقاس، ومقاومة الحريق، ونوع القفل، والماركة وبلد الصنع، والتجهيز الداخلي والتشطيب. دليل من مؤسسة نصر الله.',
       en: 'Why do safe prices in Qatar vary so much? Size, fire rating, lock type, brand and country of origin, interior fit-out and finish. A guide from Nasrallah.',
     },
     keywords: {
-      ar: 'أسعار الخزائن في قطر، سعر التجوري، سعر خزنة حديد، أسعار خزنة ضد الحريق، كم سعر الخزنة',
-      en: 'safe prices Qatar, safe price Doha, how much is a safe, fireproof safe price, steel safe cost',
+      ar: 'أسعار الخزن في قطر 2026، أسعار الخزائن في قطر، سعر التجوري، سعر خزنة حديد، أسعار خزنة ضد الحريق، كم سعر الخزنة',
+      en: 'safe prices Qatar 2026, safe prices Qatar, safe price Doha, how much is a safe, fireproof safe price, steel safe cost',
     },
     body: {
       ar: [
         {
           p: 'أول سؤال يصلنا من كثير من العملاء: كم سعر الخزنة؟ والإجابة الصادقة أن سعر الخزنة أو التجوري في قطر لا يُحدَّد بكلمة «خزنة» وحدها، بل بمجموعة من العوامل التي تجعل خزنتين متشابهتين في الشكل مختلفتين كثيرًا في السعر. في هذا المقال نشرح هذه العوامل واحدًا واحدًا، حتى تعرفوا ما الذي تدفعون مقابله، وتختاروا الخزنة التي تستحق ميزانيتكم.',
         },
+        { priceTable: true },
         { h: '1. المقاس والسعة الداخلية' },
         {
           p: 'كلما كبرت الخزنة زادت كمية الحديد والمواد العازلة فيها، وزاد وزنها وتكلفة تصنيعها ونقلها. ولهذا تبدأ الأسعار بالخزائن الصغيرة التي توضع داخل خزانة الملابس، وترتفع مع الخزائن الكبيرة بارتفاع كامل والخزائن ببابين. انتبهوا إلى السعة الداخلية لا إلى المقاس الخارجي فقط: جدار الخزنة المقاومة للحريق سميك، فتكون المساحة الداخلية أصغر بوضوح من الأبعاد الخارجية. لهذا نذكر في صفحة كل منتج الأبعاد الخارجية والداخلية معًا.',
@@ -369,6 +371,7 @@ export const articleSources: ArticleSource[] = [
         {
           p: 'One of the first questions we hear is: how much does a safe cost? The honest answer is that the price of a safe in Qatar is not set by the word “safe” alone. A handful of factors can make two safes that look alike very different in price. This article walks through those factors one by one, so you know what you are paying for and can choose the safe that deserves your budget.',
         },
+        { priceTable: true },
         { h: '1. Size and internal capacity' },
         {
           p: 'The bigger the safe, the more steel and insulation it contains, and the more it weighs and costs to make and move. Prices therefore start with compact safes that fit inside a wardrobe and rise through full-height safes and double-door safes. Look at the internal capacity, not just the outside size: the walls of a fire-resistant safe are thick, so the space inside is clearly smaller than the outside dimensions. That is why every product page on our site lists both the outside and inside dimensions.',

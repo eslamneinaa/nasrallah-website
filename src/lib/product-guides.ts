@@ -262,8 +262,16 @@ export const productGuides: Record<string, Record<Locale, Guide>> = {
       faq: { q: 'كم ساعة يتسع الدوّار؟', a: 'يتسع الدوّار لأربع ساعات، وفوقه درج جلدي لساعات أو مقتنيات أخرى.' },
       more: [
         {
-          q: 'هل فيه خزنة فيها دوار ساعات أوتوماتيك؟',
-          a: 'نعم، هذه الخزنة: دوّار مدمج لأربع ساعات أوتوماتيكية في إطار خشبي بلمسات جلدية يُبقيها تعمل وهي داخل الخزنة، وفوقه درج جلدي، وتصنيف مقاومتها للحريق ساعة واحدة.',
+          q: 'هل توجد خزنة بدوّار ساعات للبيع في قطر؟',
+          a: 'نعم، هذه الخزنة موديل ZC-50 في معرضنا بسوق العين على طريق سلوى بالدوحة: دوّار مدمج لأربع ساعات أوتوماتيكية في إطار خشبي بلمسات جلدية يُبقيها تعمل وهي داخل الخزنة، وفوقه درج جلدي. سعرها حسب الطلب.',
+        },
+        {
+          q: 'هل خزنة دوّار الساعات مقاومة للحريق؟',
+          a: 'نعم، تصنيف مقاومتها للحريق ساعة واحدة، فتحمي الساعات وما في الدرج من حرارة الحريق خلال هذه المدة.',
+        },
+        {
+          q: 'هل توصلون خزنة دوّار الساعات داخل قطر؟',
+          a: 'نعم، التوصيل مجاني داخل قطر. ولأن وزنها 62 كجم، أي أكثر من 50 كجم، يخضع توصيلها للتقييد طبقًا للموقع الداخلي للعميل، فأخبرونا بالطابق والمدخل عند الطلب.',
         },
         {
           q: 'هدية فخمة لرجل يحب الساعات؟',
@@ -276,8 +284,16 @@ export const productGuides: Record<string, Record<Locale, Guide>> = {
       faq: { q: 'How many watches does the winder hold?', a: 'Four, with a leather drawer above the winder for other watches or valuables.' },
       more: [
         {
-          q: 'Is there a safe with a built-in automatic watch winder?',
-          a: 'Yes, this one: a built-in winder for four automatic watches in a wooden frame with leather trim keeps them running inside the safe, with a leather drawer above, and a 1-hour fire rating.',
+          q: 'Is there a watch winder safe for sale in Qatar?',
+          a: 'Yes, this ZC-50 safe at our showroom in Souq Al Ein on Salwa Road, Doha: a built-in winder for four automatic watches in a wooden frame with leather trim keeps them running inside the safe, with a leather drawer above. Its price is on request.',
+        },
+        {
+          q: 'Is the watch winder safe fire resistant?',
+          a: 'Yes, it has a 1-hour fire rating, protecting the watches and what is in the drawer from the heat of a fire for that time.',
+        },
+        {
+          q: 'Do you deliver the watch winder safe in Qatar?',
+          a: 'Yes, delivery within Qatar is free. As it weighs 62 kg, more than 50 kg, delivery is subject to restrictions depending on access at the customer’s site, so tell us the floor and entrance when you order.',
         },
         {
           q: 'Luxury gift for a man who loves watches?',

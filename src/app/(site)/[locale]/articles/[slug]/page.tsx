@@ -14,6 +14,8 @@ import { fill, getDictionary, href, inBothLanguages, pick } from '@/i18n'
 import { formatArticleDate, getArticle, getArticles, type ArticleLink } from '@/lib/articles'
 import { categoryHref, collections } from '@/lib/category-content'
 import { getCatalog } from '@/lib/sanity/api'
+import { priceTable } from '@/lib/price-table'
+import { formatPrice } from '@/lib/product-details'
 import { pageMetadata, resolveLocale } from '@/lib/seo'
 import type { Locale } from '@/lib/types'
 
@@ -52,6 +54,7 @@ export default async function ArticlePage({ params }: Props) {
   const title = article.title[locale]
   const { products, categories } = await getCatalog()
   const related = article.products.flatMap((s) => products.find((p) => p.slug === s) ?? [])
+  const prices = priceTable(products)
   const links = article.links.flatMap((link) => resolveLink(link, locale) ?? [])
   const whatsapp = whatsappLink(inBothLanguages(locale, (d, lang) => fill(d.articles.whatsappText, { article: article.title[lang] })))
 
@@ -82,7 +85,7 @@ export default async function ArticlePage({ params }: Props) {
         keywords: article.keywords[locale],
         inLanguage: locale,
         datePublished: article.date,
-        dateModified: article.date,
+        dateModified: article.updated ?? article.date,
         url: pageUrl,
         mainEntityOfPage: pageUrl,
         image: `${siteConfig.url}/og.jpg`,
@@ -112,6 +115,12 @@ export default async function ArticlePage({ params }: Props) {
         <Reveal className="container-page max-w-3xl">
           <p className="eyebrow">
             {t.published} <time dateTime={article.date}>{formatArticleDate(article.date, locale)}</time>
+            {article.updated && (
+              <>
+                {' · '}
+                {t.updated} <time dateTime={article.updated}>{formatArticleDate(article.updated, locale)}</time>
+              </>
+            )}
           </p>
           <article className="mt-6 border-t border-gold-500/25 pt-4">
             {article.body[locale].map((block, i) =>
@@ -119,6 +128,39 @@ export default async function ArticlePage({ params }: Props) {
                 <h2 key={i} className="display mt-10 text-2xl text-maroon-900">
                   {block.h}
                 </h2>
+              ) : 'priceTable' in block ? (
+                <div key={i} className="mt-6">
+                  <p className="font-medium leading-loose text-maroon-900">
+                    {fill(t.priceTable.summary, { min: formatPrice(prices.min), max: formatPrice(prices.max) })}
+                  </p>
+                  <div className="mt-4 overflow-x-auto border border-gold-500/30 bg-pearl-50">
+                    <table className="w-full min-w-[30rem] text-start text-sm">
+                      <thead className="bg-pearl-100 text-ink-500">
+                        <tr>
+                          {t.priceTable.cols.map((c) => (
+                            <th key={c} scope="col" className="px-4 py-3 text-start font-medium">
+                              {c}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {prices.rows.map((row) => (
+                          <tr key={row.label.en} className="border-t border-pearl-300">
+                            <th scope="row" className="px-4 py-3 text-start font-normal text-maroon-900">
+                              {row.label[locale]}
+                              {row.note && <span className="block text-xs text-ink-500">{row.note[locale]}</span>}
+                            </th>
+                            <td className="px-4 py-3 whitespace-nowrap">{`${formatPrice(row.min)} ${t.priceTable.currency}`}</td>
+                            <td className="px-4 py-3 whitespace-nowrap">{`${formatPrice(row.max)} ${t.priceTable.currency}`}</td>
+                            <td className="px-4 py-3">{row.count}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                  <p className="mt-2 text-xs text-ink-500">{t.priceTable.source}</p>
+                </div>
               ) : 'ul' in block ? (
                 <ul key={i} className="mt-5 grid gap-3">
                   {block.ul.map((item) => (

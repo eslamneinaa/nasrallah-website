@@ -57,7 +57,7 @@ export const businessSupply: Record<Locale, SupplyCopy> = {
     subtitle: 'عرض سعر واحد لكل ما تحتاجه مؤسستكم من خزائن ولوكرات ودواليب وخزائن ملفات، مع التوصيل داخل قطر.',
     intro: [
       'منذ عام 1906 تورّد مؤسسة نصر الله التجارية الخزائن ووسائل الحفظ الآمن من معرضها في سوق العين على طريق سلوى بالدوحة، ووضع أكثر من 1000 عميل ثقتهم بها، من الوزارات والهيئات الخاصة والبنوك والشركات والأفراد.',
-      'نوفّر للمؤسسات خزائن UCHIDA وSAKURA وKUROGANE المقاومة للحريق وخزائن الإيداع والخزائن الفندقية، ودواليب GODREJ الحديدية ولوكراتها وخزائن ملفاتها، وخزائن المفاتيح وصناديق النقود. أخبرونا بما تحتاجونه وبعدد المواقع، ونجهّز عرض سعر بالكميات يشمل كل الأنواع في طلب واحد.',
+      'نوفّر للمؤسسات خزنة مكتب لكل قسم وخزائن مكتبية للشركات: خزائن UCHIDA وSAKURA وKUROGANE المقاومة للحريق وخزائن الإيداع والخزائن الفندقية، ودواليب GODREJ الحديدية ولوكراتها وخزائن ملفاتها، وخزائن المفاتيح وصناديق النقود. أخبرونا بما تحتاجونه وبعدد المواقع، ونجهّز عرض سعر بالكميات يشمل كل الأنواع في طلب واحد.',
     ],
     sectorsTitle: 'ماذا يحتاج كل قطاع؟',
     sectors: [
@@ -99,8 +99,8 @@ export const businessSupply: Record<Locale, SupplyCopy> = {
       'التوصيل مجاني داخل قطر، والخزائن التي يزيد وزنها على 50 كجم يخضع توصيلها للتقييد طبقًا للموقع الداخلي للعميل، فأخبرونا بالطوابق والمداخل مسبقًا.',
     ],
     clientsTitle: 'من الجهات التي تثق بنا',
-    officeTitle: 'خزائن المكاتب في قطر',
-    officeIntro: 'خزائن تناسب المكاتب والشركات لحفظ النقود والمستندات والسجلات، مرتبة من الأقل سعرًا. الأسعار بالريال القطري، والتوصيل مجاني داخل قطر.',
+    officeTitle: 'خزنة مكتب وخزائن مكتبية للشركات في قطر',
+    officeIntro: 'خزنة مكتب لحفظ النقود والمستندات، وخزائن مكتبية للشركات لحفظ السجلات والأرشيف، مرتبة من الأقل سعرًا. الأسعار بالريال القطري، والتوصيل مجاني داخل قطر، ويخضع توصيل الخزائن التي يزيد وزنها على 50 كجم للتقييد طبقًا للموقع الداخلي للعميل.',
     homeTitle: 'خزائن المنازل والبيوت في قطر',
     homeIntro: 'خزائن تناسب البيوت لحفظ الذهب والجوازات والنقود والمجوهرات، مرتبة من الأقل سعرًا. الأسعار بالريال القطري، والتوصيل مجاني داخل قطر.',
     cols: ['الخزنة', 'الموديل', 'السعر'],
@@ -171,7 +171,7 @@ export const businessSupply: Record<Locale, SupplyCopy> = {
     ],
     clientsTitle: 'Some of the organisations that trust us',
     officeTitle: 'Office safes in Qatar',
-    officeIntro: 'Safes suited to offices and companies for cash, documents and records, from the lowest price up. Prices in Qatari riyals, with free delivery within Qatar.',
+    officeIntro: 'Safes suited to offices and companies for cash, documents and records, from the lowest price up. Prices in Qatari riyals, with free delivery within Qatar; delivery of safes over 50 kg is subject to restrictions depending on access at the customer’s site.',
     homeTitle: 'Home safes in Qatar',
     homeIntro: 'Safes suited to homes for gold, passports, cash and jewellery, from the lowest price up. Prices in Qatari riyals, with free delivery within Qatar.',
     cols: ['Safe', 'Model', 'Price'],

@@ -1,7 +1,8 @@
 import { articleSources } from './articles-data'
 import type { Locale } from './types'
 
-export type ArticleBlock = { h: string } | { p: string } | { ul: string[] }
+/** `priceTable` renders the current price ranges by type, worked out from the product data at build time. */
+export type ArticleBlock = { h: string } | { p: string } | { ul: string[] } | { priceTable: true }
 
 /** Related link shown under an article: a site page, a product category or another article. */
 export type ArticleLink =
@@ -13,6 +14,8 @@ export type ArticleSource = {
   slug: string
   /** Publish date, YYYY-MM-DD in Qatar time. */
   date: string
+  /** Last substantive update, YYYY-MM-DD, shown beside the publish date and used as dateModified. */
+  updated?: string
   title: Record<Locale, string>
   /** A shorter page <title> (≤ 65 characters) when the headline is longer. */
   seoTitle?: Partial<Record<Locale, string>>

@@ -188,6 +188,14 @@ export const categoryGuides: Record<string, Record<Locale, CategoryGuide>> = {
           q: 'هل خزنة الفندق تتسع لابتوب؟',
           a: 'المقاسات الداخلية لخزنة SAKURA موديل UBHS-16 هي 36.6 × 29.6 × 22.5 سم، ولموديل UBHS-14 هي 36 × 25.6 × 22.5 سم. قارنوها بمقاس اللابتوب قبل الطلب، أو أحضروه إلى المعرض لتجربته.',
         },
+        {
+          q: 'ما الخزائن الفندقية المتوفرة لديكم وأسعارها؟',
+          a: 'ثلاثة موديلات: SAKURA موديل UBHS-16 بقفل رقمي وشاشة بسعر 1,390 ريال قطري، وSAKURA موديل UBHS-14 الأصغر بسعر 1,290 ريال، وUCHIDA موديل HS-23K1 بقفل مفتاح وتصنيف حريق ساعة بسعر 1,150 ريال.',
+        },
+        {
+          q: 'هل توردون خزائن فندقية بكميات للفنادق والشقق الفندقية؟',
+          a: 'نعم، نورّد الخزائن الفندقية بالكميات للفنادق والشقق الفندقية والمجمعات السكنية وسكن الموظفين. أخبرونا بعدد الغرف والموديل المطلوب، ونرسل عرض سعر شاملًا مع التوصيل المجاني داخل قطر.',
+        },
       ],
     },
     en: {
@@ -213,6 +221,14 @@ export const categoryGuides: Record<string, Record<Locale, CategoryGuide>> = {
         {
           q: 'Does the hotel safe fit a laptop?',
           a: 'The SAKURA UBHS-16 measures 36.6 × 29.6 × 22.5 cm inside, and the UBHS-14 36 × 25.6 × 22.5 cm. Compare these with your laptop before ordering, or bring it to the showroom to try.',
+        },
+        {
+          q: 'Which hotel safes do you have, and at what prices?',
+          a: 'Three models: the SAKURA UBHS-16 with a digital keypad and display at QAR 1,390, the smaller SAKURA UBHS-14 at QAR 1,290, and the UCHIDA HS-23K1 with a key lock and a 1-hour fire rating at QAR 1,150.',
+        },
+        {
+          q: 'Do you supply hotel safes in bulk for hotels and serviced apartments?',
+          a: 'Yes, we supply hotel safes in bulk to hotels, serviced apartments, residential compounds and staff housing. Tell us the number of rooms and the model you want, and we will send a full quotation with free delivery within Qatar.',
         },
       ],
     },
@@ -385,6 +401,10 @@ export const categoryGuides: Record<string, Record<Locale, CategoryGuide>> = {
           q: 'الفرق بين خزانة الملفات العادية والمقاومة للحريق؟',
           a: 'الخزانة المقاومة للحريق فيها عزل يحمي الورق من الحرارة، ولذلك هي أثقل وأغلى بكثير: خزائن GODREJ العادية بين 23 و38 كجم، أما خزائن الملفات المقاومة للحريق فبين 320 و400 كجم. والأسعار في جدول المقارنة بهذه الصفحة.',
         },
+        {
+          q: 'كيف أطلب عرض سعر لتجهيز أرشيف شركة؟',
+          a: 'أرسلوا لنا عدد الخزائن والأدراج المطلوبة، وهل تحتاجون خزائن مقاومة للحريق، عبر نموذج طلب عرض السعر أو واتساب، ونرسل عرض سعر شاملًا. ولأن خزائن الملفات المقاومة للحريق يزيد وزنها على 50 كجم، يخضع توصيلها المجاني للتقييد طبقًا للموقع الداخلي للعميل.',
+        },
       ],
     },
     en: {
@@ -418,6 +438,10 @@ export const categoryGuides: Record<string, Record<Locale, CategoryGuide>> = {
         {
           q: 'What is the difference between a standard and a fire-resistant filing cabinet?',
           a: 'A fire-resistant cabinet is insulated to protect paper from heat, which makes it much heavier and dearer: our standard GODREJ cabinets weigh 23 to 38 kg, the fire-resistant ones 320 to 400 kg. Prices are in the comparison table on this page.',
+        },
+        {
+          q: 'How do I request a quotation to equip a company archive?',
+          a: 'Send us the number of cabinets and drawers you need, and whether they must be fire-resistant, through the quote form or WhatsApp, and we will send a full quotation. As the fire-resistant filing cabinets weigh more than 50 kg, their free delivery is subject to restrictions depending on access at the customer’s site.',
         },
       ],
     },
@@ -625,6 +649,14 @@ export const categoryGuides: Record<string, Record<Locale, CategoryGuide>> = {
           q: 'كم باب في عمود اللوكر؟',
           a: 'من باب واحد إلى ستة: باب واحد (LC1)، أو خانتان (LC2)، أو ثلاثة أبواب (LC3)، أو أربع خانات (LC4)، أو ستة أبواب (LC6). وكلها بالمقاس الخارجي نفسه: 38 × 183 × 45.7 سم.',
         },
+        {
+          q: 'كيف أطلب عرض سعر لوكرات لشركة أو مدرسة؟',
+          a: 'أرسلوا لنا عدد الموظفين أو الطلاب وعدد المواقع عبر نموذج طلب عرض السعر أو واتساب، ونرد عليكم بعرض سعر شامل بعدد الأعمدة والأبواب والألوان. والتوصيل مجاني داخل قطر.',
+        },
+        {
+          q: 'هل توردون لوكرات للمصانع وسكن العمال؟',
+          a: 'نعم. لوكرات GODREJ من باب واحد إلى ستة أبواب في العمود تناسب المصانع وسكن العمال والشركات، ونجهّز عروض أسعار للكميات.',
+        },
       ],
     },
     en: {
@@ -654,6 +686,14 @@ export const categoryGuides: Record<string, Record<Locale, CategoryGuide>> = {
         {
           q: 'How many doors can one locker column have?',
           a: 'One to six: one door (LC1), two tiers (LC2), three doors (LC3), four tiers (LC4) or six doors (LC6). All share the same outside size: 38 × 183 × 45.7 cm.',
+        },
+        {
+          q: 'How do I request a locker quotation for a company or school?',
+          a: 'Send us the number of staff or students and sites through the quote form or WhatsApp, and we will reply with a full quotation listing the columns, doors and colours. Delivery within Qatar is free.',
+        },
+        {
+          q: 'Do you supply lockers for factories and labour accommodation?',
+          a: 'Yes. GODREJ lockers with one to six doors per column suit factories, labour accommodation and companies, and we quote for quantities.',
         },
       ],
     },
@@ -732,7 +772,7 @@ export const categoryHighlights: Record<string, string[]> = {
   'deposit-safes': ['uchida-deposit-safe', 'uchida-night-deposit-safe'],
   'hotel-safes': ['sakura-digital-hotel-safe', 'sakura-compact-digital-hotel-safe', 'uchida-key-hotel-safe'],
   'luxury-safes': ['uchida-designer-fire-resistant-safe', 'watch-winder-safe', 'sakura-floral-safe'],
-  'jewellery-watch-interiors': ['uchida-fire-resistant-jewellery-and-watch-safe', 'jewellery-display-drawers', 'watch-drawers', 'travel-jewellery-cases'],
+  'jewellery-watch-interiors': ['uchida-fire-resistant-jewellery-and-watch-safe', 'jewellery-display-drawers', 'watch-drawers', 'watch-winder-safe', 'travel-jewellery-cases'],
   'filing-cabinets': ['uchida-fire-resistant-records-cabinet', 'sakura-fire-resistant-filing-cabinet', 'godrej-five-drawer-filing-cabinet'],
   'key-cabinets': ['uchida-key-cabinet', 'uchida-tall-key-cabinet'],
   'cash-boxes': ['bsm-digital-auto-cash-box', 'bsm-portable-cash-box', 'bsm-auto-cash-box'],

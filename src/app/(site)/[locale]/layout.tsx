@@ -66,6 +66,29 @@ export default async function LocaleLayout({ children, params }: LocaleParams & 
     sameAs: socialProfiles,
     email: siteConfig.email,
     telephone: siteConfig.phones.map((p) => p.tel),
+    contactPoint: [
+      ...siteConfig.phones.map((p) => ({
+        '@type': 'ContactPoint',
+        contactType: 'customer service',
+        name: 'Landline',
+        telephone: p.tel,
+        areaServed: 'QA',
+        availableLanguage: ['ar', 'en'],
+      })),
+      ...(siteConfig.whatsapp
+        ? [
+            {
+              '@type': 'ContactPoint',
+              contactType: 'WhatsApp',
+              name: 'WhatsApp',
+              telephone: `+${siteConfig.whatsapp}`,
+              url: `https://wa.me/${siteConfig.whatsapp}`,
+              areaServed: 'QA',
+              availableLanguage: ['ar', 'en'],
+            },
+          ]
+        : []),
+    ],
     faxNumber: siteConfig.fax.tel,
     address: {
       '@type': 'PostalAddress',

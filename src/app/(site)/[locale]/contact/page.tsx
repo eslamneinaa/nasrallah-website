@@ -6,7 +6,7 @@ import { Reveal } from '@/components/motion/Reveal'
 import { Khatam } from '@/components/ornaments'
 import { PageFaq, faqJsonLd } from '@/components/PageFaq'
 import { PageHero } from '@/components/PageHero'
-import { mapEmbedSrc, siteConfig, telHref, whatsappLink } from '@/config/site'
+import { brandList, mapEmbedSrc, siteConfig, telHref, whatsappLink } from '@/config/site'
 import { fill, getDictionary, href, inBothLanguages } from '@/i18n'
 import { pageMetadata, resolveLocale, type LocaleParams } from '@/lib/seo'
 import { pageTerms } from '@/lib/search-terms'
@@ -87,6 +87,7 @@ export default async function ContactPage({ params }: LocaleParams) {
       ),
     },
     { label: t.address, value: <address className="not-italic">{siteConfig.address[locale]}</address> },
+    { label: t.brandsLabel, value: fill(dict.common.brandsLine, { brands: brandList(locale) }) },
     {
       label: t.hours,
       value: (

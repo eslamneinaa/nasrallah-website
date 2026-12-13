@@ -74,6 +74,12 @@ export const websiteJsonLd = {
 
 export const telHref = (tel: string) => `tel:${tel}`
 
+/** "UCHIDA, SAKURA, GODREJ and KUROGANE" / «UCHIDA وSAKURA وGODREJ وKUROGANE», from siteConfig.brands. */
+export const brandList = (locale: 'ar' | 'en') => {
+  const b = [...siteConfig.brands]
+  return locale === 'ar' ? b.join(' و') : `${b.slice(0, -1).join(', ')} and ${b[b.length - 1]}`
+}
+
 /** Returns a wa.me link, or null when no WhatsApp number is configured. */
 export const whatsappLink = (text?: string) =>
   siteConfig.whatsapp ? `https://wa.me/${siteConfig.whatsapp}${text ? `?text=${encodeURIComponent(text)}` : ''}` : null

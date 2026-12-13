@@ -8,8 +8,8 @@ import { PageFaq, faqJsonLd } from '@/components/PageFaq'
 import { PageHero } from '@/components/PageHero'
 import { SectionHeading } from '@/components/SectionHeading'
 import { YearsValue } from '@/components/YearsValue'
-import { siteConfig } from '@/config/site'
-import { getDictionary, href } from '@/i18n'
+import { brandList, siteConfig, telHref } from '@/config/site'
+import { fill, getDictionary, href } from '@/i18n'
 import { pageMetadata, resolveLocale, type LocaleParams } from '@/lib/seo'
 import { pageTerms } from '@/lib/search-terms'
 
@@ -42,6 +42,7 @@ export default async function AboutPage({ params }: LocaleParams) {
                   {p}
                 </p>
               ))}
+              <p className="text-lg leading-loose text-ink-500">{fill(dict.common.brandsLine, { brands: brandList(locale) })}</p>
             </Reveal>
           </div>
           <Reveal delay={0.15} className="px-3 lg:col-span-5">
@@ -55,6 +56,28 @@ export default async function AboutPage({ params }: LocaleParams) {
               </p>
               <p className="mt-4 leading-relaxed">{siteConfig.address[locale]}</p>
               <p className="mt-3 text-sm text-pearl-200/65">{siteConfig.hours.compact[locale]}</p>
+              <dl className="mt-4 space-y-1.5 text-sm">
+                <div className="flex flex-wrap gap-x-2">
+                  <dt className="text-gold-400">{dict.contact.phone}:</dt>
+                  <dd className="flex flex-wrap gap-x-3">
+                    {siteConfig.phones.map((p) => (
+                      <a key={p.tel} href={telHref(p.tel)} dir="ltr" className="hover:text-gold-300">
+                        {siteConfig.dialCode} {p.display}
+                      </a>
+                    ))}
+                  </dd>
+                </div>
+                {siteConfig.whatsapp && (
+                  <div className="flex flex-wrap gap-x-2">
+                    <dt className="text-gold-400">{dict.contact.whatsapp}:</dt>
+                    <dd>
+                      <a href={`https://wa.me/${siteConfig.whatsapp}`} dir="ltr" className="hover:text-gold-300">
+                        {siteConfig.dialCode} {siteConfig.whatsappDisplay}
+                      </a>
+                    </dd>
+                  </div>
+                )}
+              </dl>
             </div>
           </Reveal>
         </div>

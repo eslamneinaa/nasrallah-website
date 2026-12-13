@@ -59,23 +59,23 @@ export const categoryContent: Record<string, Record<Locale, CategoryCopy>> = {
   },
   'hotel-safes': {
     ar: {
-      heading: 'خزنة فندقية وخزائن غرف الفنادق في قطر',
-      metaTitle: 'خزنة فندقية في قطر — خزائن غرف الفنادق بقفل رقمي أو مفتاح',
+      heading: 'مورد خزن فندقية للغرف في قطر',
+      metaTitle: 'مورد خزن فندقية للغرف في قطر — بقفل رقمي أو مفتاح',
       description:
-        'خزنة فندقية في قطر من SAKURA وUCHIDA لغرف الفنادق والشقق الفندقية وسكن الموظفين: بقفل رقمي بشاشة أو بمفتاح، مع توصيل مجاني وعروض أسعار للكميات.',
+        'مورد خزنة فندقية في قطر: خزن SAKURA وUCHIDA لغرف الفنادق والشقق الفندقية وسكن الموظفين، بقفل رقمي بشاشة أو بمفتاح، مع توريد بالكميات وتوصيل مجاني.',
       intro: [
         'خزنة الغرفة من أول ما يبحث عنه النزيل: مكان صغير آمن لجواز السفر والنقود والهاتف والمجوهرات. نوفّر خزائن فندقية صغيرة توضع داخل خزانة الملابس أو أسفل المكتب، بقفل رقمي بشاشة من SAKURA حاصل على شهادة CE، أو بقفل مفتاح بسيط من UCHIDA باللون الأسود أو البيج.',
-        'وتناسب أيضًا الشقق الفندقية والمجمعات السكنية وسكن الموظفين، والبيوت لمن يريد خزنة صغيرة. نجهّز عروض أسعار للكميات لتجهيز فندق أو مبنى كامل، والتوصيل مجاني داخل قطر.',
+        'نورّد الخزن الفندقية بالكميات للفنادق والشقق الفندقية، وتناسب أيضًا المجمعات السكنية وسكن الموظفين والبيوت لمن يريد خزنة صغيرة. أخبرونا بعدد الغرف، ونجهّز عرض سعر لتجهيز فندق أو مبنى كامل، والتوصيل مجاني داخل قطر.',
       ],
     },
     en: {
-      heading: 'Hotel Safes in Qatar',
-      metaTitle: 'Hotel Safes in Qatar — In-Room Safes, Digital or Key Lock',
+      heading: 'Hotel Room Safes Supplier in Qatar',
+      metaTitle: 'Hotel Room Safes Supplier in Qatar — Digital or Key Lock',
       description:
-        'Hotel safes in Qatar from SAKURA and UCHIDA for hotel rooms, serviced apartments and staff housing, with a digital or key lock. Free delivery.',
+        'Hotel room safes supplier in Qatar: SAKURA and UCHIDA safes for hotels, serviced apartments and staff housing, digital or key lock, bulk supply, free delivery.',
       intro: [
         'An in-room safe is one of the first things guests look for: a small, secure place for passports, cash, phones and jewellery. We carry compact hotel safes that sit inside a wardrobe or under a desk, with a CE-approved SAKURA digital lock and display, or a simple UCHIDA key lock in black or beige.',
-        'They also suit serviced apartments, residential compounds, staff housing and homes that need a small safe. We prepare quotations for quantities to equip a whole hotel or building, and delivery is free across Qatar.',
+        'We supply hotel safes in bulk to hotels and serviced apartments, and they also suit residential compounds, staff housing and homes that need a small safe. Tell us the number of rooms and we will quote to equip a whole hotel or building, with free delivery across Qatar.',
       ],
     },
   },
@@ -127,23 +127,25 @@ export const categoryContent: Record<string, Record<Locale, CategoryCopy>> = {
   },
   'filing-cabinets': {
     ar: {
-      heading: 'خزانة ملفات حديد وخزائن سجلات مقاومة للحريق في قطر',
-      metaTitle: 'خزانة ملفات حديد في قطر — خزائن أرشيف ومقاومة للحريق بأدراج',
+      heading: 'دواليب ملفات مقاومة للحريق وخزانة ملفات حديد في قطر للمكاتب والشركات',
+      metaTitle: 'دواليب ملفات مقاومة للحريق في قطر للمكاتب والشركات',
       description:
-        'خزانة ملفات حديد وخزائن أرشيف في قطر من UCHIDA وSAKURA وGODREJ: من درجين إلى خمسة أدراج، منها خزائن سجلات مقاومة للحريق، للمكاتب والشركات والجهات الحكومية.',
+        'دواليب ملفات مقاومة للحريق وخزانة ملفات حديد في قطر للمكاتب والشركات: UCHIDA وSAKURA وGODREJ من درجين إلى خمسة أدراج، مع عروض أسعار للكميات.',
       intro: [
         'لحفظ الملفات والعقود والسجلات بترتيب وأمان. نوفّر خزائن ملفات حديدية من GODREJ بدرجين وثلاثة وخمسة أدراج للعمل اليومي، وخزائن سجلات مقاومة للحريق من UCHIDA وSAKURA للمستندات الأصلية التي لا يمكن تعويضها.',
         'أقفال بمفتاح لكل درج أو بلوحة أرقام رقمية، بألوان تناسب أي مكتب. ونجهّز عروض أسعار شاملة لتجهيز الأرشيف الكامل مع التوصيل المجاني.',
+        'وللطلبات الكبيرة من الشركات والمكاتب والجهات الحكومية، أرسلوا لنا عدد الخزائن والأدراج المطلوبة، وهل تحتاجون خزائن مقاومة للحريق، عبر نموذج طلب عرض السعر أو واتساب، ونرسل عرض سعر شاملًا. ويخضع توصيل الخزائن التي يزيد وزنها على 50 كجم للتقييد طبقًا للموقع الداخلي للعميل.',
       ],
     },
     en: {
-      heading: 'Filing Cabinets and Fire-Resistant Records Cabinets in Qatar',
-      metaTitle: 'Filing Cabinets in Qatar — Steel & Fire-Resistant',
+      heading: 'Fire-Resistant and Steel Filing Cabinets in Qatar for Offices and Companies',
+      metaTitle: 'Fire-Resistant Filing Cabinets in Qatar for Offices & Companies',
       description:
-        'Filing and archive cabinets in Qatar from UCHIDA, SAKURA and GODREJ: two to five drawers, including fire-resistant records cabinets, for offices.',
+        'Fire-resistant filing cabinets in Qatar for offices and companies from UCHIDA and SAKURA, plus GODREJ steel filing cabinets with two to five drawers.',
       intro: [
         'For keeping files, contracts and records organised and secure. We carry GODREJ steel filing cabinets with two, three and five drawers for everyday work, and fire-resistant records cabinets from UCHIDA and SAKURA for originals that cannot be replaced.',
         'Choose a key lock on every drawer or a digital keypad, in finishes that suit any office. We prepare full quotations for equipping a whole archive, with free delivery.',
+        'For larger orders from companies, offices and government bodies, send us the number of cabinets and drawers you need, and whether they must be fire-resistant, through the quote form or WhatsApp, and we will send a full quotation. Delivery of cabinets over 50 kg is subject to restrictions depending on access at the customer’s site.',
       ],
     },
   },
@@ -215,25 +217,27 @@ export const categoryContent: Record<string, Record<Locale, CategoryCopy>> = {
   },
   'steel-lockers': {
     ar: {
-      heading: 'لوكرات حديد في قطر للموظفين والمدارس',
-      metaTitle: 'لوكرات حديد في قطر — لوكرات موظفين ومدارس وأندية GODREJ',
+      heading: 'مورد لوكرات حديد في قطر للموظفين والمدارس والنوادي',
+      metaTitle: 'مورد لوكرات حديد في قطر للموظفين والمدارس والنوادي',
       description:
-        'لوكرات حديدية من GODREJ في قطر: من باب واحد إلى ستة أبواب في العمود، للموظفين والمدارس والأندية والمصانع، بلونَي البيج والزيتي، مع توصيل مجاني.',
+        'مورد لوكرات حديد في قطر للشركات والمكاتب والمدارس والمصانع والنوادي: لوكرات GODREJ من باب إلى ستة أبواب، مع عروض أسعار للكميات وتوصيل مجاني.',
       articleLine: { article: 'rust-resistant-steel-lockers-in-qatar', before: 'تختارون لوكرات لمكان رطب؟ اقرؤوا دليلنا عن ', anchor: 'لوكرات حديد مقاومة للصدأ في قطر', after: '.' },
       intro: [
         'اللوكر يمنح كل موظف أو طالب مكانًا خاصًا بقفل لحفظ أغراضه. نوفّر لوكرات GODREJ الحديدية من باب واحد لتعليق الملابس وزيّ العمل إلى ستة أبواب للهواتف والمحافظ.',
         'أخبرونا بعدد الأشخاص وما يحتاج كل منهم إلى حفظه، ونرشّح لكم التوزيع المناسب مع عرض سعر شامل.',
+        'نورّد اللوكرات بالكميات للشركات والمكاتب والمدارس والمصانع والنوادي الرياضية وسكن العمال: أرسلوا لنا عدد الموظفين أو الطلاب وعدد المواقع عبر نموذج طلب عرض السعر أو واتساب، ونرسل لكم عرض سعر شاملًا بعدد الأعمدة والأبواب والألوان، والتوصيل مجاني داخل قطر.',
       ],
     },
     en: {
-      heading: 'Steel Lockers in Qatar',
-      metaTitle: 'Steel Lockers in Qatar — Staff, School & Gym Lockers',
+      heading: 'Steel Lockers Supplier in Qatar',
+      metaTitle: 'Steel Lockers Supplier in Qatar — Staff, School & Gym Lockers',
       description:
-        'GODREJ steel lockers in Qatar: one to six doors per column, for staff, schools, clubs and factories, in beige and olive, with free delivery.',
+        'Steel lockers supplier in Qatar for companies, offices, schools, factories and gyms: GODREJ lockers with one to six doors, bulk quotes and free delivery.',
       articleLine: { article: 'rust-resistant-steel-lockers-in-qatar', before: 'Choosing lockers for a humid space? Read our guide to ', anchor: 'rust-proof steel lockers in Qatar', after: '.' },
       intro: [
         'A locker gives every employee or student a private, lockable place for their belongings. We carry GODREJ steel lockers from a single door for hanging uniforms to six doors for phones and wallets.',
         'Tell us how many people need lockers and what each needs to store, and we will recommend the right layout with a full quotation.',
+        'We supply lockers in bulk to companies, offices, schools, factories, gyms and labour accommodation: send us the number of staff or students and sites through the quote form or WhatsApp, and we will send a full quotation with the number of columns, doors and colours, with free delivery within Qatar.',
       ],
     },
   },

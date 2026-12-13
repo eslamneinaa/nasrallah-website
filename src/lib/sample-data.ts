@@ -221,10 +221,11 @@ const catalogue: Product[] = [
       en: 'A white safe fitted with a four-watch winder in a wooden frame, keeping automatic watches wound and secure, with a leather drawer above.',
       ar: 'خزنة بيضاء مجهّزة بدوّار لأربع ساعات في إطار خشبي، يُبقي الساعات الأوتوماتيكية تعمل وهي في أمان، مع درج جلدي في الأعلى.',
     },
-    fullDesc: desc(
-      'Automatic watches stop when they sit still. This safe keeps four of them turning on a built-in watch winder, set in a wooden frame with leather trim and softly lit rotors, so they are wound, protected and ready to wear. A leather drawer above holds straps and smaller pieces.',
-      'الساعات الأوتوماتيكية تتوقف إذا تُركت دون حركة. تُبقي هذه الخزنة أربع ساعات في دوران مستمر على دوّار ساعات (Watch Winder) مدمج في إطار خشبي بلمسات جلدية وبكرات مضيئة، فتبقى الساعات تعمل ومحمية وجاهزة للبس، ويضم الدرج الجلدي العلوي الأحزمة والقطع الصغيرة.',
-    ),
+    fullDesc: {
+      en: [para('Looking for a watch winder safe in Qatar? This fire-resistant safe, model ZC-50, has a built-in winder for four automatic watches. It is rated for 1 hour against fire, measures 43.5 × 52.9 × 46.5 cm outside (W × H × D), weighs 62 kg and is made in Korea. Its price is on request.', 'en0'), para('Automatic watches stop when they sit still. This safe keeps four of them turning on a built-in watch winder, set in a wooden frame with leather trim and softly lit rotors, so they are wound, protected and ready to wear. A leather drawer above holds straps and smaller pieces.', 'en1'), para(showroomNote.en, 'en2')],
+      ar: [para('تبحثون عن خزنة بدوّار ساعات في قطر؟ هذه الخزنة المقاومة للحريق موديل ZC-50 فيها دوّار مدمج لأربع ساعات أوتوماتيكية، وتصنيف مقاومتها للحريق ساعة واحدة، وأبعادها الخارجية 43.5 × 52.9 × 46.5 سم (عرض × ارتفاع × عمق)، ووزنها 62 كجم، وهي صنع كوريا، وسعرها حسب الطلب.', 'ar0'), para('الساعات الأوتوماتيكية تتوقف إذا تُركت دون حركة. تُبقي هذه الخزنة أربع ساعات في دوران مستمر على دوّار ساعات (Watch Winder) مدمج في إطار خشبي بلمسات جلدية وبكرات مضيئة، فتبقى الساعات تعمل ومحمية وجاهزة للبس، ويضم الدرج الجلدي العلوي الأحزمة والقطع الصغيرة.', 'ar1'), para(showroomNote.ar, 'ar2')],
+    },
+
     images: [
       img('watch-winder-safe', 1086, 1448, 'White safe with a four-watch winder lit in blue inside a wooden frame', 'خزنة بيضاء بدوّار لأربع ساعات مضاء بالأزرق داخل إطار خشبي'),
       img('watch-winder-safe-detail', 1086, 1448, 'The watch winder inside the white safe, holding automatic watches', 'دوّار الساعات داخل الخزنة البيضاء وعليه ساعات أوتوماتيكية'),

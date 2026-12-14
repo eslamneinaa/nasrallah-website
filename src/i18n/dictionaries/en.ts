@@ -601,7 +601,7 @@ const en = {
   },
   consent: {
     region: 'Privacy notice',
-    text: "We use cookies to understand how the site is used and improve it; anything typed into forms is masked. You can turn this off anytime in 'Privacy settings'.",
+    text: "We use cookies to understand how the site is used and improve it. You can turn this off anytime in 'Privacy settings'.",
     policy: 'Privacy policy',
     ok: 'OK',
     settings: 'Privacy settings',

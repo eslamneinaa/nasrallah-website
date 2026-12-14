@@ -31,6 +31,7 @@ export function Field({ name, label, error, optionalLabel, className = '', multi
     'aria-invalid': error ? true : undefined,
     'aria-describedby': describedBy,
     className: 'field-input',
+    'data-clarity-mask': 'true',
   }
   return (
     <div className={className}>
@@ -66,7 +67,7 @@ export function Honeypot() {
     <div aria-hidden="true" className="absolute -start-[9999px] h-px w-px overflow-hidden">
       <label>
         Leave this field empty
-        <input type="checkbox" name="botcheck" tabIndex={-1} autoComplete="off" />
+        <input type="checkbox" name="botcheck" tabIndex={-1} autoComplete="off" data-clarity-mask="true" />
       </label>
     </div>
   )
@@ -111,6 +112,7 @@ export function SuccessState({ title, text, action }: { title: string; text: str
   return (
     <motion.div
       role="status"
+      data-clarity-mask="true"
       initial={{ opacity: 0, scale: 0.96 }}
       animate={{ opacity: 1, scale: 1 }}
       className="flex flex-col items-center px-4 py-12 text-center"

@@ -40,7 +40,7 @@ export function QuoteForm({ locale, dict, initialProduct = '' }: Props) {
   }
 
   return (
-    <form onSubmit={onSubmit} noValidate className="relative grid gap-5 sm:grid-cols-2">
+    <form onSubmit={onSubmit} noValidate data-clarity-mask="true" className="relative grid gap-5 sm:grid-cols-2">
       <Honeypot />
       <Field name="name" label={dict.name} error={errors.name} autoComplete="name" required />
       <Field name="company" label={dict.company} optionalLabel={dict.optional} autoComplete="organization" />

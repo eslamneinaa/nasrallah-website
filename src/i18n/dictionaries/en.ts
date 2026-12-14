@@ -523,7 +523,7 @@ const en = {
     metaTitle: 'Privacy Policy',
     metaDescription: 'How Nasrallah Trading Est collects, uses and protects your information.',
     title: 'Privacy policy',
-    updated: 'Last updated: November 2026',
+    updated: 'Last updated: 14 December 2026',
     intro:
       'Nasrallah Trading Est (“we”, “us”) respects your privacy. This policy explains what information we collect through nasrallahtrading.com, how we use it, and the choices you have.',
     sections: [
@@ -546,7 +546,7 @@ const en = {
       {
         title: 'Third-party services',
         body: [
-          'Form submissions are delivered to our inbox through Web3Forms. The site is hosted on Cloudflare, product content is managed with Sanity, our showroom map is provided by Google Maps, and site usage is measured with Google Analytics. Each provider processes data under its own privacy policy.',
+          'Form submissions are delivered to our inbox through Web3Forms. The site is hosted on Cloudflare, product content is managed with Sanity, our showroom map is provided by Google Maps, and site usage is measured with Google Analytics and, only with your consent, Microsoft Clarity. Each provider processes data under its own privacy policy.',
         ],
       },
       {
@@ -554,6 +554,16 @@ const en = {
         body: [
           'We use Google Analytics to understand how many people visit and how the site is used; it sets cookies for that purpose only. We do not use advertising cookies. Embedded services (such as maps or spam protection) may set cookies required for their operation.',
           'You can delete or block cookies in your browser settings, or turn off Google Analytics with Google’s official add-on: tools.google.com/dlpage/gaoptout',
+        ],
+      },
+      {
+        title: 'Microsoft Clarity (only with your consent)',
+        body: [
+          'With your consent only, we use Microsoft Clarity, a service provided by Microsoft, to see aggregated clicks and scrolling (heatmaps) and masked recordings of visits, so we can find what is hard to use on the site and improve it. Clarity does not load at all until you press “Accept” in the privacy banner.',
+          'What is collected: your device and browser type, the pages you visit, clicks, scrolling and your approximate country. What you type into fields and the content of our contact and quotation forms are masked and not recorded, and we never send Clarity your name, phone number, email address or the details of your enquiry.',
+          'Clarity sets the cookies _clck and _clsk on this site to link the pages you visit; Microsoft may also set its own cookies on its domains. The data is processed by Microsoft and may be stored outside Qatar. Microsoft’s privacy statement: https://privacy.microsoft.com/privacystatement',
+          'Retention: Microsoft keeps Clarity recordings for 30 days from the time of recording, and heatmaps and a small sample of recordings for up to 9 months.',
+          'You can withdraw or give your consent at any time with the “Privacy settings” link at the bottom of every page. When you withdraw, we tell Clarity, remove its cookies from this site and stop loading it. Your choice is kept in your browser for six months. For any question about your personal data, email info@nasrallahtrading.com.',
         ],
       },
       {
@@ -586,6 +596,14 @@ const en = {
     rights: 'All rights reserved.',
     privacy: 'Privacy policy',
     categories: 'Categories',
+  },
+  consent: {
+    region: 'Privacy settings',
+    text: 'We use cookies to understand and improve the user experience, and only turn them on with your consent.',
+    policy: 'Privacy policy',
+    accept: 'Accept',
+    decline: 'Decline',
+    settings: 'Privacy settings',
   },
   common: {
     brandsLine: 'We sell safes and storage from {brands}.',

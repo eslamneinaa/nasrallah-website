@@ -8,6 +8,7 @@ import { brandPages } from '@/lib/brands'
 import { categoryHref, collections } from '@/lib/category-content'
 import type { Category, Locale } from '@/lib/types'
 import { Logo } from './Logo'
+import { PrivacySettingsButton } from './PrivacyConsent'
 import { OrnamentRule } from './ornaments'
 
 type Props = { locale: Locale; dict: Dictionary; categories: Category[] }
@@ -173,9 +174,12 @@ export function Footer({ locale, dict, categories }: Props) {
           <p>
             © {year} {siteConfig.name[locale]}. {dict.footer.rights}
           </p>
-          <Link href={href(locale, 'privacy-policy')} className="transition hover:text-gold-300">
-            {dict.footer.privacy}
-          </Link>
+          <span className="flex flex-wrap gap-x-5 gap-y-2">
+            <Link href={href(locale, 'privacy-policy')} className="transition hover:text-gold-300">
+              {dict.footer.privacy}
+            </Link>
+            <PrivacySettingsButton label={dict.consent.settings} className="transition hover:text-gold-300" />
+          </span>
         </div>
       </div>
     </footer>

@@ -108,6 +108,7 @@ export function ProductsExplorer({ locale, products, categories, dict, cardCta, 
             <Search className="pointer-events-none absolute start-4 top-1/2 h-4 w-4 -translate-y-1/2 text-gold-600" strokeWidth={1.5} aria-hidden="true" />
             <input
               type="search"
+              data-clarity-mask="true"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={dict.searchPlaceholder}

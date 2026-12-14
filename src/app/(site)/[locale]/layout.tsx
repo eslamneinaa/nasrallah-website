@@ -5,6 +5,7 @@ import { Analytics } from '@/components/Analytics'
 import { Footer } from '@/components/Footer'
 import { Header } from '@/components/Header'
 import { MotionProvider } from '@/components/motion/MotionProvider'
+import { PrivacyConsent } from '@/components/PrivacyConsent'
 import { WhatsAppFloat } from '@/components/WhatsAppFloat'
 import { siteConfig, socialProfiles, websiteJsonLd } from '@/config/site'
 import { dirOf, getDictionary, inBothLanguages, locales } from '@/i18n'
@@ -125,6 +126,7 @@ export default async function LocaleLayout({ children, params }: LocaleParams & 
         </MotionProvider>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
         <Analytics />
+        <PrivacyConsent locale={locale} labels={dict.consent} />
       </body>
     </html>
   )

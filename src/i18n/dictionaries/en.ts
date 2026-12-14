@@ -546,24 +546,26 @@ const en = {
       {
         title: 'Third-party services',
         body: [
-          'Form submissions are delivered to our inbox through Web3Forms. The site is hosted on Cloudflare, product content is managed with Sanity, our showroom map is provided by Google Maps, and site usage is measured with Google Analytics and, only with your consent, Microsoft Clarity. Each provider processes data under its own privacy policy.',
+          'Form submissions are delivered to our inbox through Web3Forms. The site is hosted on Cloudflare, product content is managed with Sanity, our showroom map is provided by Google Maps, and site usage is measured with Google Analytics and Microsoft Clarity. Each provider processes data under its own privacy policy.',
         ],
       },
       {
         title: 'Cookies',
         body: [
-          'We use Google Analytics to understand how many people visit and how the site is used; it sets cookies for that purpose only. We do not use advertising cookies. Embedded services (such as maps or spam protection) may set cookies required for their operation.',
-          'You can delete or block cookies in your browser settings, or turn off Google Analytics with Google’s official add-on: tools.google.com/dlpage/gaoptout',
+          'We use analytics cookies from Google Analytics and Microsoft Clarity only; we do not use advertising cookies. Embedded services (such as maps or spam protection) may set cookies required for their operation.',
+          'You can turn the analytics cookies off with the “Privacy settings” link at the bottom of every page, or delete and block cookies in your browser settings.',
         ],
       },
       {
-        title: 'Microsoft Clarity (only with your consent)',
+        title: 'Google Analytics and Microsoft Clarity',
         body: [
-          'With your consent only, we use Microsoft Clarity, a service provided by Microsoft, to see aggregated clicks and scrolling (heatmaps) and masked recordings of visits, so we can find what is hard to use on the site and improve it. Clarity does not load at all until you press “Accept” in the privacy banner.',
-          'What is collected: your device and browser type, the pages you visit, clicks, scrolling and your approximate country. What you type into fields and the content of our contact and quotation forms are masked and not recorded, and we never send Clarity your name, phone number, email address or the details of your enquiry.',
-          'Clarity sets the cookies _clck and _clsk on this site to link the pages you visit; Microsoft may also set its own cookies on its domains. The data is processed by Microsoft and may be stored outside Qatar. Microsoft’s privacy statement: https://privacy.microsoft.com/privacystatement',
-          'Retention: Microsoft keeps Clarity recordings for 30 days from the time of recording, and heatmaps and a small sample of recordings for up to 9 months.',
-          'You can withdraw or give your consent at any time with the “Privacy settings” link at the bottom of every page. When you withdraw, we tell Clarity, remove its cookies from this site and stop loading it. Your choice is kept in your browser for six months. For any question about your personal data, email info@nasrallahtrading.com.',
+          'We use Google Analytics (by Google) and Microsoft Clarity (by Microsoft) for our legitimate purpose of measuring and improving the website: to learn which pages are visited, what visitors search for, where they click and what is hard to use.',
+          'What Google Analytics collects: the pages you visit, where the visit came from, your device and browser type, your approximate country and city, searches on the site, taps on the WhatsApp, call, email and map buttons, and form submissions without their content. It sets the cookies _ga and _ga_*.',
+          'What Microsoft Clarity collects: your device and browser type, the pages you visit, clicks, scrolling, your approximate country, heatmaps and masked recordings of visits. It sets the cookies _clck and _clsk, and Microsoft may set its own cookies on its domains.',
+          'What you type into fields and the content of our contact and quotation forms are masked in Clarity and not recorded, and we never send Google or Microsoft your name, phone number, email address or the details of your enquiry. We do not use these tools for advertising; their advertising settings are turned off.',
+          'The data is processed by Google and Microsoft and may be stored outside Qatar. Google’s privacy policy: https://policies.google.com/privacy; Microsoft’s privacy statement: https://privacy.microsoft.com/privacystatement',
+          'Retention: Google Analytics deletes user and event data automatically after 2 or 14 months, according to the retention setting of our account. Microsoft keeps Clarity recordings for 30 days from the time of recording, and heatmaps and a small sample of recordings for up to 9 months.',
+          'Turning it off: use the “Privacy settings” link at the bottom of every page, switch “Analytics” off and press “Save”. We then tell both tools, delete their cookies from this site and do not load them for you again until you switch it back on. Your choice is kept in your browser for six months. For any question about your personal data, email info@nasrallahtrading.com.',
         ],
       },
       {
@@ -598,13 +600,17 @@ const en = {
     categories: 'Categories',
   },
   consent: {
-    region: 'Privacy settings',
-    text: 'We use cookies to understand and improve the user experience, and only turn them on with your consent.',
+    region: 'Privacy notice',
+    text: "We use cookies to understand how the site is used and improve it; anything typed into forms is masked. You can turn this off anytime in 'Privacy settings'.",
     policy: 'Privacy policy',
-    accept: 'Accept',
-    decline: 'Decline',
+    ok: 'OK',
     settings: 'Privacy settings',
+    toggle: 'Analytics',
+    toggleHint: 'Google Analytics and Microsoft Clarity',
+    save: 'Save',
+    close: 'Close',
   },
+
   common: {
     brandsLine: 'We sell safes and storage from {brands}.',
     faq: 'Frequently asked questions',

@@ -3,6 +3,7 @@
 import { useEffect } from 'react'
 import { siteConfig } from '@/config/site'
 import { contactEvent, gtag, track } from '@/lib/analytics'
+import { trackingAllowed } from '@/lib/consent'
 
 /** Load gtag.js this long after the page has loaded if the visitor has not interacted yet. */
 const FALLBACK_MS = 6000
@@ -19,7 +20,10 @@ export function Analytics() {
   const id = siteConfig.googleAnalyticsId
 
   useEffect(() => {
-    if (!id) return
+    // Opted out in Privacy settings, or a route that is never tracked: load nothing.
+    if (!id || !trackingAllowed()) return
+    // Consent mode v2: we run no ads, so every ad_* signal stays denied.
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' })
     gtag('js', new Date())
     gtag('config', id)
 

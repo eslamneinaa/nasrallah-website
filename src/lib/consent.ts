@@ -1,39 +1,50 @@
 /**
- * The visitor's choice about optional analytics (Microsoft Clarity), kept in
- * the browser for six months. Nothing optional loads until the choice is
- * "granted"; with no stored choice the banner asks.
+ * Notice + opt-out: Google Analytics and Microsoft Clarity run for every
+ * visitor who has not turned "Analytics" off in Privacy settings. The opt-out
+ * and the dismissed notice are each remembered in the browser for six months.
  */
 export type AnalyticsChoice = 'granted' | 'denied'
 
-const KEY = 'nt-privacy-consent'
+const CHOICE_KEY = 'nt-privacy-consent'
+const NOTICE_KEY = 'nt-privacy-notice'
 const SIX_MONTHS_MS = 183 * 24 * 60 * 60 * 1000
 
-/** Fired on window whenever the choice changes. */
-export const CONSENT_EVENT = 'nt:consent-change'
-/** Fired on window by the footer's "Privacy settings" link to reopen the banner. */
+/** Fired on window by the footer's "Privacy settings" link to open the settings panel. */
 export const OPEN_SETTINGS_EVENT = 'nt:privacy-settings'
 
-/** The stored choice, or null if there is none or it is older than six months. */
-export function readChoice(): AnalyticsChoice | null {
+/** Never track these: the CMS studio and any admin, leads, dashboard or API route. */
+export const EXCLUDED_PATHS = /^\/(studio|admin|leads|dashboard|api)(\/|$)/
+
+function readFresh(key: string): Record<string, unknown> | null {
   try {
-    const raw = window.localStorage.getItem(KEY)
+    const raw = window.localStorage.getItem(key)
     if (!raw) return null
-    const saved = JSON.parse(raw) as { analytics?: string; at?: number }
-    if (!saved.at || Date.now() - saved.at > SIX_MONTHS_MS) {
-      window.localStorage.removeItem(KEY)
+    const saved = JSON.parse(raw) as Record<string, unknown>
+    if (typeof saved.at !== 'number' || Date.now() - saved.at > SIX_MONTHS_MS) {
+      window.localStorage.removeItem(key)
       return null
     }
-    return saved.analytics === 'granted' || saved.analytics === 'denied' ? saved.analytics : null
+    return saved
   } catch {
     return null
   }
 }
 
-export function saveChoice(analytics: AnalyticsChoice) {
+function write(key: string, value: Record<string, unknown>) {
   try {
-    window.localStorage.setItem(KEY, JSON.stringify({ analytics, at: Date.now() }))
+    window.localStorage.setItem(key, JSON.stringify({ ...value, at: Date.now() }))
   } catch {
     // Storage blocked (private mode, settings): the choice still applies to this page.
   }
-  window.dispatchEvent(new CustomEvent<AnalyticsChoice>(CONSENT_EVENT, { detail: analytics }))
 }
+
+/** True when the visitor has turned analytics off (and the opt-out is under six months old). */
+export const optedOut = () => readFresh(CHOICE_KEY)?.analytics === 'denied'
+
+/** Whether analytics may run on this page: not opted out, not an excluded route. */
+export const trackingAllowed = () => !optedOut() && !EXCLUDED_PATHS.test(window.location.pathname)
+
+export const saveChoice = (analytics: AnalyticsChoice) => write(CHOICE_KEY, { analytics })
+
+export const noticeDismissed = () => readFresh(NOTICE_KEY) !== null
+export const dismissNotice = () => write(NOTICE_KEY, { dismissed: true })

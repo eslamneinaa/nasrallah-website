@@ -1,4 +1,5 @@
 import { siteConfig } from '@/config/site'
+import { trackingAllowed } from './consent'
 
 type DataLayerWindow = Window & { dataLayer?: unknown[] }
 
@@ -17,7 +18,7 @@ export function gtag(..._args: unknown[]) {
  * Events sent before gtag.js has loaded wait in the queue and go out with it.
  */
 export function track(name: string, params: Record<string, string | number> = {}) {
-  if (!siteConfig.googleAnalyticsId || typeof window === 'undefined') return
+  if (!siteConfig.googleAnalyticsId || typeof window === 'undefined' || !trackingAllowed()) return
   gtag('event', name, params)
 }
 

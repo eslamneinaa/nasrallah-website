@@ -67,15 +67,29 @@ jobs:
       - if: steps.due.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
         run: npm run build
 
-      - name: Deploy to Cloudflare Pages
+      # What IndexNow was last sent; when the cache has expired, the deploy script
+      # records the live sitemap before deploying instead.
+      - name: Restore the IndexNow state
+        if: steps.due.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/cache/restore@v4
+        with:
+          path: .indexnow-state.json
+          key: indexnow-state-${{ github.run_id }}
+          restore-keys: indexnow-state-
+
+      # Deploys, waits until the domain serves the new build, then sends IndexNow
+      # the pages whose lastmod changed since the last send (scripts/deploy.mjs).
+      - name: Deploy to Cloudflare Pages and notify IndexNow
         id: deploy
         if: (steps.due.outputs.due == 'true' || github.event_name == 'workflow_dispatch') && env.CLOUDFLARE_API_TOKEN != '' && env.NEXT_PUBLIC_WEB3FORMS_CONTACT_KEY != ''
-        run: npx --yes wrangler@4.157.0 pages deploy out --project-name=nasrallah-website --branch=main --commit-message="Scheduled build $(TZ=Asia/Qatar date +%F)"
+        run: npm run deploy -- --commit-message="Scheduled build $(TZ=Asia/Qatar date +%F)"
 
-      - name: Tell Bing about today's article (IndexNow)
-        if: steps.deploy.outcome == 'success'
-        continue-on-error: true
-        run: node scripts/indexnow.mjs
+      - name: Save the IndexNow state
+        if: always() && hashFiles('.indexnow-state.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .indexnow-state.json
+          key: indexnow-state-${{ github.run_id }}
 
       - name: Warn when a secret is missing
         if: env.CLOUDFLARE_API_TOKEN == '' || env.NEXT_PUBLIC_WEB3FORMS_CONTACT_KEY == ''

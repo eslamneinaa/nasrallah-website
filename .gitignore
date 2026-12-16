@@ -9,3 +9,6 @@ next-env.d.ts
 .env
 .DS_Store
 .wrangler/
+
+# What IndexNow was last sent (scripts/indexnow.mjs)
+.indexnow-state.json

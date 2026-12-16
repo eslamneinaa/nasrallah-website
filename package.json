@@ -9,6 +9,8 @@
     "postbuild": "node scripts/flatten-segment-files.mjs && node scripts/resize-images.mjs && node scripts/og-images.mjs",
     "preview": "npx --yes serve@14 out -l 3000",
     "typecheck": "tsc --noEmit",
+    "deploy": "node scripts/deploy.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
     "sanity:deploy": "sanity deploy"
   },
   "engines": {

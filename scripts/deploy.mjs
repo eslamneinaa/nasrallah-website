@@ -5,7 +5,8 @@
  *   2. deploys out/ to Cloudflare Pages
  *   3. waits until the live /sitemap.xml is the one just built (a deploy can report
  *      success before the domain serves it)
- *   4. sends IndexNow the URLs whose lastmod changed since the last send
+ *   4. after 60 s, sends IndexNow the URLs whose lastmod changed since the last send,
+ *      each checked live first (200, no noindex)
  *
  *   npm run deploy -- --commit-message="Scheduled build 2026-12-16"
  */
@@ -42,7 +43,7 @@ if (!live) {
 } else {
   console.log('Deploy is live.')
   try {
-    node('scripts/indexnow.mjs')
+    node('scripts/indexnow.mjs', '--after-deploy')
   } catch {
     console.log('IndexNow failed; the deploy itself is live.')
   }

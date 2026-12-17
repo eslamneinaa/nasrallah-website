@@ -39,6 +39,7 @@ const filingUB4 = { outside: [54, 153, 68], weightKg: 320, country: 'KOREA', fir
 
 export const productDetails: Record<string, ProductDetails> = {
   'uchida-full-height-fire-resistant-safe': { model: 'UBO-335E', price: 14600, inside: [53, 114.5, 46], outside: [70, 138.5, 63], weightKg: 335, country: 'KOREA', fireHours: 2, colours: ['GREY', 'BLACK'] },
+  'uchida-tall-digital-safe-pbb-105': { model: 'PBB-105', price: 26990, outside: [75, 175, 69.2], weightKg: 493, country: 'THAILAND', fireHours: 2, colours: ['WHITE'] },
   'uchida-white-safe-with-steel-shelves': { model: 'PB-103', price: 15600, inside: [57.4, 104.9, 46], outside: [75, 130, 69.2], weightKg: 375, country: 'THAILAND', fireHours: 2, colours: ['BEIGE', 'WHITE', 'BLACK'] },
   // Safes with drawers and drawer interiors: price on request (owner, 14 Nov 2026).
   'uchida-red-safe-with-leather-drawers': { model: 'ZC-50', inside: [31.5, 38.6, 32.5], outside: [43.5, 52.9, 46.5], weightKg: 62, country: 'KOREA', fireHours: 1, colours: ['WHITE', 'BLACK', 'RED'] },

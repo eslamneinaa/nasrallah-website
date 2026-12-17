@@ -42,6 +42,7 @@ export const officeSafes = [
   'uchida-digital-safe-bk-30be',
   'uchida-full-height-fire-resistant-safe',
   'uchida-white-safe-with-steel-shelves',
+  'uchida-tall-digital-safe-pbb-105',
   'uchida-black-safe-with-steel-shelves',
   'sakura-multi-lock-safe',
   'uchida-double-door-digital-safe',

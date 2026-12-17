@@ -110,6 +110,33 @@ const catalogue: Product[] = [
     order: 2,
   },
   {
+    _id: 'p62',
+    slug: 'uchida-tall-digital-safe-pbb-105',
+    name: { en: 'UCHIDA Fire-Resistant Tall Digital Safe with Shelves, Model PBB-105', ar: 'خزنة UCHIDA مقاومة للحريق طويلة بقفل رقمي وأرفف موديل PBB-105' },
+    category: fire,
+    shortDesc: {
+      en: 'A tall white UCHIDA safe, 175 cm high, with a digital keypad, a key lock and a lever handle, opening onto four shelves and a lockable drawer below.',
+      ar: 'خزنة UCHIDA بيضاء طويلة بارتفاع 175 سم، بلوحة أرقام رقمية وقفل بمفتاح ومقبض ذراع، تنفتح على أربعة أرفف ودرج سفلي بقفل.',
+    },
+    fullDesc: desc(
+      'A tall white UCHIDA safe for offices, companies and homes that keep a lot in one place: 175 cm high, made in Thailand and rated for two hours against fire. A digital keypad with a display, a key lock and a lever handle sit together on one panel, and the heavy door swings on three external hinges. Inside, four shelves hold files, cash and boxes, with a drawer with its own key lock at the bottom for smaller valuables.',
+      'خزنة UCHIDA بيضاء طويلة للمكاتب والشركات والبيوت التي تحفظ الكثير في مكان واحد: ارتفاعها 175 سم، صنع تايلاند، ومقاومة للحريق لمدة ساعتين. لوحة أرقام رقمية بشاشة وقفل بمفتاح ومقبض ذراع على لوحة واحدة، ويدور بابها المتين على ثلاث مفصلات خارجية. وفي الداخل أربعة أرفف للملفات والنقود والعلب، وفي الأسفل درج بقفل مفتاح خاص به للمقتنيات الصغيرة.',
+    ),
+    images: [
+      img('uchida-tall-digital-safe-pbb-105', 1086, 1448, 'Tall white UCHIDA safe, model PBB-105, with a digital keypad, key lock and lever handle', 'خزنة UCHIDA بيضاء طويلة موديل PBB-105 بقفل رقمي وقفل مفتاح ومقبض ذراع'),
+      img('uchida-tall-digital-safe-pbb-105-open', 1086, 1448, 'The white UCHIDA PBB-105 safe open, with four shelves and a lockable drawer below', 'خزنة UCHIDA البيضاء موديل PBB-105 مفتوحة، بأربعة أرفف ودرج سفلي بقفل'),
+    ],
+    specTable: [
+      brand,
+      spec('Lock', 'القفل', 'Digital keypad with display, key and lever handle', 'لوحة أرقام رقمية بشاشة، ومفتاح ومقبض ذراع'),
+      spec('Interior', 'التجهيز الداخلي', 'Four shelves and a lockable drawer', 'أربعة أرفف ودرج بقفل'),
+      spec('Hinges', 'المفصلات', 'Three external hinges', 'ثلاث مفصلات خارجية'),
+      spec('Finish', 'اللون', 'White', 'أبيض'),
+    ],
+    isFeatured: false,
+    order: 2.5,
+  },
+  {
     _id: 'p52',
     slug: 'uchida-black-safe-with-steel-shelves',
     name: { en: 'UCHIDA Fire-Resistant Safe with Steel Shelves, Model PB-104', ar: 'خزنة UCHIDA مقاومة للحريق بأرفف حديدية موديل PB-104' },
@@ -185,16 +212,17 @@ const catalogue: Product[] = [
     name: { en: 'UCHIDA Designer Fire-Resistant Safe, Model Z/CFP-R', ar: 'خزنة UCHIDA فاخرة مقاومة للحريق بتصاميم متعددة موديل Z/CFP-R' },
     category: luxury,
     shortDesc: {
-      en: 'One UCHIDA fire-resistant safe, model Z/CFP-R, in five door designs: walnut grain, black and gold marble, white marble, charcoal fluted, and cream and navy fluted.',
-      ar: 'خزنة UCHIDA مقاومة للحريق موديل Z/CFP-R بخمسة تصاميم للباب: نقشة خشب الجوز، والرخام الأسود والذهبي، والرخام الأبيض، والواجهة المضلّعة الفحمية، والمضلّعة بلونين كريمي وكحلي.',
+      en: 'One UCHIDA fire-resistant safe, model Z/CFP-R, in six door designs: walnut grain, black and gold marble, black marble, white marble, charcoal fluted, and cream and navy fluted.',
+      ar: 'خزنة UCHIDA مقاومة للحريق موديل Z/CFP-R بستة تصاميم للباب: نقشة خشب الجوز، والرخام الأسود والذهبي، والرخام الأسود، والرخام الأبيض، والواجهة المضلّعة الفحمية، والمضلّعة بلونين كريمي وكحلي.',
     },
     fullDesc: desc(
-      'Security that looks like furniture. The same UCHIDA fire-resistant safe comes with a choice of door: a warm walnut grain in a black steel frame; black marble effect veined in gold and white; white marble effect with soft grey veins; a fluted charcoal front; or a two-tone fluted front, cream above and navy below. Each has a fingerprint reader and a touch keypad in the panel above the door. Choose the design that suits your majlis, dressing room or executive office.',
-      'أمان بمظهر قطعة أثاث. خزنة UCHIDA نفسها المقاومة للحريق، مع اختيار تصميم الباب: نقشة خشب الجوز الدافئة في إطار من الفولاذ الأسود، أو نقشة الرخام الأسود بعروق ذهبية وبيضاء، أو الرخام الأبيض بعروق رمادية ناعمة، أو الواجهة المضلّعة بلون فحمي، أو المضلّعة بلونين: كريمي في الأعلى وكحلي في الأسفل. ولكل تصميم قارئ بصمة ولوحة أرقام تعمل باللمس أعلى الباب. اختاروا التصميم الذي يناسب مجلسكم أو غرفة الملابس أو مكتب الإدارة.',
+      'Security that looks like furniture. The same UCHIDA fire-resistant safe comes with a choice of door: a warm walnut grain in a black steel frame; black marble effect veined in gold and white; black marble effect with white veins; white marble effect with soft grey veins; a fluted charcoal front; or a two-tone fluted front, cream above and navy below. Each has a fingerprint reader and a touch keypad in the panel above the door. Choose the design that suits your majlis, dressing room or executive office.',
+      'أمان بمظهر قطعة أثاث. خزنة UCHIDA نفسها المقاومة للحريق، مع اختيار تصميم الباب: نقشة خشب الجوز الدافئة في إطار من الفولاذ الأسود، أو نقشة الرخام الأسود بعروق ذهبية وبيضاء، أو الرخام الأسود بعروق بيضاء، أو الرخام الأبيض بعروق رمادية ناعمة، أو الواجهة المضلّعة بلون فحمي، أو المضلّعة بلونين: كريمي في الأعلى وكحلي في الأسفل. ولكل تصميم قارئ بصمة ولوحة أرقام تعمل باللمس أعلى الباب. اختاروا التصميم الذي يناسب مجلسكم أو غرفة الملابس أو مكتب الإدارة.',
     ),
     images: [
       img('uchida-black-gold-marble-safe', 1176, 1338, 'UCHIDA safe with a black and gold marble-effect door, fingerprint reader and touch keypad', 'خزنة UCHIDA بباب بنقشة الرخام الأسود والذهبي، مع قارئ بصمة ولوحة أرقام باللمس'),
       img('uchida-walnut-safe', 1254, 1254, 'UCHIDA safe with a walnut wood-grain door and black steel frame', 'خزنة UCHIDA بباب بنقشة خشب الجوز وإطار من الفولاذ الأسود'),
+      img('uchida-black-marble-safe', 1143, 1376, 'UCHIDA safe with a black marble-effect door veined in white, and a fingerprint reader above the door', 'خزنة UCHIDA بباب بنقشة الرخام الأسود بعروق بيضاء، مع قارئ بصمة أعلى الباب'),
       img('uchida-white-marble-safe', 1122, 1402, 'UCHIDA safe with a white marble-effect door, fingerprint reader and touch keypad', 'خزنة UCHIDA بباب بنقشة الرخام الأبيض، مع قارئ بصمة ولوحة أرقام باللمس'),
       img('uchida-fluted-safe', 1254, 1254, 'UCHIDA safe with a fluted charcoal front', 'خزنة UCHIDA بواجهة مضلّعة بلون فحمي'),
       img('uchida-two-tone-fluted-safe', 1254, 1254, 'UCHIDA safe with a cream and navy fluted front, fingerprint reader and touch keypad', 'خزنة UCHIDA بواجهة مضلّعة بلونين كريمي وكحلي، مع قارئ بصمة ولوحة أرقام باللمس'),
@@ -202,7 +230,7 @@ const catalogue: Product[] = [
     specTable: [
       brand,
       spec('Lock', 'القفل', 'Fingerprint reader, touch keypad and emergency key', 'قارئ بصمة ولوحة أرقام باللمس، ومفتاح طوارئ'),
-      spec('Door designs', 'تصاميم الباب', 'Walnut grain, black & gold marble, white marble, charcoal fluted, cream & navy fluted', 'نقشة خشب الجوز، رخام أسود وذهبي، رخام أبيض، مضلّعة فحمي، مضلّعة كريمي وكحلي'),
+      spec('Door designs', 'تصاميم الباب', 'Walnut grain, black & gold marble, black marble, white marble, charcoal fluted, cream & navy fluted', 'نقشة خشب الجوز، رخام أسود وذهبي، رخام أسود، رخام أبيض، مضلّعة فحمي، مضلّعة كريمي وكحلي'),
     ],
     isFeatured: true,
     order: 14,

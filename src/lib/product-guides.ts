@@ -21,6 +21,16 @@ export const productGuides: Record<string, Record<Locale, Guide>> = {
       faq: { q: 'Can this safe hold documents and cash together?', a: 'Yes. It is designed to protect its contents from fire and theft, and its full height takes files and cash together. Its fire rating is 2 hours.' },
     },
   },
+  'uchida-tall-digital-safe-pbb-105': {
+    ar: {
+      idealFor: ['المكاتب والشركات التي تحفظ ملفات ونقودًا كثيرة', 'الجهات الحكومية والبنوك والمؤسسات', 'البيوت الكبيرة التي تريد خزنة رئيسية طويلة'],
+      faq: { q: 'ما الفرق بينها وبين خزنة UCHIDA موديل PB-103؟', a: 'كلتاهما صنع تايلاند بتصنيف حريق ساعتين، بعرض 75 سم وعمق 69.2 سم، لكن PBB-105 أطول: ارتفاعها 175 سم مقابل 130 سم، ووزنها 493 كجم مقابل 375 كجم، وفيها أربعة أرفف ودرج بقفل، وسعرها 26,990 ريال مقابل 15,600 ريال.' },
+    },
+    en: {
+      idealFor: ['Offices and companies keeping a lot of files and cash', 'Government bodies, banks and institutions', 'Large homes that want one tall main safe'],
+      faq: { q: 'How does it differ from the UCHIDA PB-103?', a: 'Both are made in Thailand with a 2-hour fire rating, 75 cm wide and 69.2 cm deep, but the PBB-105 is taller: 175 cm against 130 cm, it weighs 493 kg against 375 kg, it has four shelves and a lockable drawer, and it costs QAR 26,990 against QAR 15,600.' },
+    },
+  },
   'uchida-white-safe-with-steel-shelves': {
     ar: {
       idealFor: ['غرف الملابس والبيوت ذات الأثاث الفاتح', 'من يريد أرففًا لترتيب الملفات والنقود والعلب', 'المكاتب الصغيرة التي تفضّل خزنة بيضاء'],
@@ -242,11 +252,11 @@ export const productGuides: Record<string, Record<Locale, Guide>> = {
   'uchida-designer-fire-resistant-safe': {
     ar: {
       idealFor: ['المجالس ومكاتب الإدارة العليا', 'غرف الملابس والبيوت ذات الديكور الفاخر', 'من يريد اختيار تصميم الباب الذي يناسب ديكوره'],
-      faq: { q: 'ما تصاميم الباب المتوفرة؟', a: 'خمسة تصاميم: نقشة خشب الجوز، والرخام الأسود والذهبي، والرخام الأبيض، والواجهة المضلّعة الفحمية، والمضلّعة بلونين كريمي وكحلي.' },
+      faq: { q: 'ما تصاميم الباب المتوفرة؟', a: 'ستة تصاميم: نقشة خشب الجوز، والرخام الأسود والذهبي، والرخام الأسود بعروق بيضاء، والرخام الأبيض، والواجهة المضلّعة الفحمية، والمضلّعة بلونين كريمي وكحلي.' },
     },
     en: {
       idealFor: ['Majlis and executive offices', 'Dressing rooms and homes with luxurious décor', 'Anyone who wants to pick the door design that suits their décor'],
-      faq: { q: 'Which door designs are available?', a: 'Five: walnut grain, black and gold marble, white marble, charcoal fluted, and cream and navy fluted.' },
+      faq: { q: 'Which door designs are available?', a: 'Six: walnut grain, black and gold marble, black marble veined in white, white marble, charcoal fluted, and cream and navy fluted.' },
     },
   },
 

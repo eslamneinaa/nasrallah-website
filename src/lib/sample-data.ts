@@ -305,6 +305,35 @@ const catalogue: Product[] = [
     order: 18.5,
   },
   {
+    _id: 'p61',
+    slug: 'uchida-watch-winder-safe-bk-265ke',
+    name: { en: 'UCHIDA Fire-Resistant Safe with Watch Winder and Drawers, Model BK-265KE', ar: 'خزنة UCHIDA مقاومة للحريق بدوّار ساعات وأدراج موديل BK-265KE' },
+    category: interiors,
+    shortDesc: {
+      en: 'A tall black UCHIDA BK-265KE safe with a custom interior: a four-watch winder in a wood-framed glass case, six red drawers and a lockable drawer below.',
+      ar: 'خزنة UCHIDA سوداء طويلة موديل BK-265KE بتصميم داخلي مخصّص: دوّار لأربع ساعات في إطار خشبي بواجهة زجاجية، وستة أدراج حمراء، ودرج سفلي بقفل.',
+    },
+    fullDesc: desc(
+      'The black UCHIDA BK-265KE safe, made in Korea and rated for two hours against fire, fitted with a custom interior for a watch and jewellery collection. At the top, a winder for four automatic watches sits in a wood-framed case behind a glass front, keeping the watches wound and on view. Below it, six red drawers hold watches, jewellery and small valuables, and a black drawer with its own key lock and handle sits at the bottom. Outside, a digital keypad and a key lock sit beside the lever handle on one panel.',
+      'خزنة UCHIDA السوداء موديل BK-265KE، صنع كوريا ومقاومة للحريق لمدة ساعتين، بتصميم داخلي مخصّص لمجموعة الساعات والمجوهرات. في الأعلى دوّار لأربع ساعات أوتوماتيكية في إطار خشبي بواجهة زجاجية، يُبقي الساعات تعمل وظاهرة. وتحته ستة أدراج حمراء للساعات والمجوهرات والمقتنيات الصغيرة، وفي الأسفل درج أسود بقفل مفتاح خاص به ومقبض. ومن الخارج لوحة أرقام رقمية وقفل بمفتاح بجوار مقبض الذراع على لوحة واحدة.',
+    ),
+    images: [
+      img('uchida-watch-winder-safe-bk-265ke-open', 1086, 1448, 'Black UCHIDA BK-265KE safe open, with a four-watch winder, six red drawers and a lockable drawer below', 'خزنة UCHIDA سوداء موديل BK-265KE مفتوحة، بدوّار لأربع ساعات وستة أدراج حمراء ودرج سفلي بقفل'),
+      img('uchida-watch-winder-safe-bk-265ke', 1086, 1448, 'Black UCHIDA safe, model BK-265KE, closed, with a digital keypad, key lock and lever handle', 'خزنة UCHIDA سوداء موديل BK-265KE مغلقة، بقفل رقمي وقفل مفتاح ومقبض ذراع'),
+      img('uchida-watch-winder-safe-bk-265ke-interior', 1086, 1448, 'Four-watch winder in a wood-framed glass case above six red drawers and a black lockable drawer', 'دوّار لأربع ساعات في إطار خشبي بواجهة زجاجية فوق ستة أدراج حمراء ودرج أسود بقفل'),
+    ],
+    specTable: [
+      brand,
+      spec('Protection', 'الحماية', 'Fire-resistant', 'مقاومة للحريق'),
+      spec('Lock', 'القفل', 'Digital keypad, key and lever handle', 'لوحة أرقام رقمية ومفتاح ومقبض'),
+      spec('Watch winder', 'دوّار الساعات', 'Four watches, wood-framed glass case', 'أربع ساعات، في إطار خشبي بواجهة زجاجية'),
+      spec('Interior', 'التجهيز الداخلي', 'Custom: six red drawers and a lockable drawer below', 'مخصّص: ستة أدراج حمراء ودرج سفلي بقفل'),
+      spec('Finish', 'اللون', 'Black', 'أسود'),
+    ],
+    isFeatured: false,
+    order: 18.6,
+  },
+  {
     _id: 'p5',
     slug: 'jewellery-display-drawers',
     name: { en: 'Jewellery Display Drawers', ar: 'أدراج عرض المجوهرات' },
@@ -979,6 +1008,54 @@ const catalogue: Product[] = [
     ],
     isFeatured: false,
     order: 5,
+  },
+  {
+    _id: 'p59',
+    slug: 'uchida-safe-k-one-key-n',
+    name: { en: 'UCHIDA Fire-Resistant White Key-Lock Safe, Model K-ONE KEY N', ar: 'خزنة UCHIDA مقاومة للحريق بيضاء بقفل مفتاح موديل K-ONE KEY N' },
+    category: fire,
+    shortDesc: {
+      en: 'A white UCHIDA safe with one key lock and a chrome lever handle on the door.',
+      ar: 'خزنة UCHIDA بيضاء بقفل مفتاح واحد ومقبض ذراع من الكروم على الباب.',
+    },
+    fullDesc: desc(
+      'A white UCHIDA safe that opens with one key and a chrome lever handle, with no code to remember and no battery. It is made in Thailand, weighs 100 kg and is rated for two hours against fire, for cash, documents and valuables at home, in the office or in the shop. The door swings on two external hinges.',
+      'خزنة UCHIDA بيضاء تُفتح بمفتاح واحد ومقبض ذراع من الكروم، بلا رقم سري تتذكرونه ولا بطارية. صنع تايلاند، ووزنها 100 كجم، ومقاومة للحريق لمدة ساعتين، للنقود والمستندات والمقتنيات الثمينة في البيت أو المكتب أو المحل. ويدور بابها على مفصلتين خارجيتين.',
+    ),
+    images: [
+      img('uchida-safe-k-one-key-n-white', 1086, 1448, 'White UCHIDA safe, model K-ONE KEY N, with a key lock and a chrome lever handle', 'خزنة UCHIDA بيضاء موديل K-ONE KEY N بقفل مفتاح ومقبض ذراع من الكروم'),
+    ],
+    specTable: [
+      brand,
+      spec('Lock', 'القفل', 'Key and lever handle', 'مفتاح ومقبض ذراع'),
+      spec('Hinges', 'المفصلات', 'Two external hinges', 'مفصلتان خارجيتان'),
+    ],
+    isFeatured: false,
+    order: 5,
+  },
+  {
+    _id: 'p60',
+    slug: 'uchida-key-safe-sl-70',
+    name: { en: 'UCHIDA Fire-Resistant Key-Lock Safe, Model SL-70', ar: 'خزنة UCHIDA مقاومة للحريق بقفل مفتاح موديل SL-70' },
+    category: fire,
+    shortDesc: {
+      en: 'A compact white UCHIDA safe that opens with one key, rated for two hours against fire.',
+      ar: 'خزنة UCHIDA بيضاء صغيرة تُفتح بمفتاح واحد، ومقاومة للحريق لمدة ساعتين.',
+    },
+    fullDesc: desc(
+      'A compact white UCHIDA safe with a single key lock on a plain door: turn the key and open, with no code and no battery. At 51.8 cm high it fits in a wardrobe, under a desk or behind a counter, and it is rated for two hours against fire for cash, passports and documents. It is made in Thailand, weighs 70 kg, and the door swings on two external hinges.',
+      'خزنة UCHIDA بيضاء صغيرة بقفل مفتاح واحد على باب بسيط: تديرون المفتاح فتُفتح، بلا رقم سري ولا بطارية. وبارتفاع 51.8 سم تناسب داخل الدولاب أو تحت المكتب أو خلف الكاونتر، ومقاومة للحريق لمدة ساعتين للنقود والجوازات والمستندات. صنع تايلاند، ووزنها 70 كجم، ويدور بابها على مفصلتين خارجيتين.',
+    ),
+    images: [
+      img('uchida-key-safe-sl-70-white', 1086, 1448, 'White UCHIDA safe, model SL-70, with a single key lock', 'خزنة UCHIDA بيضاء موديل SL-70 بقفل مفتاح واحد'),
+    ],
+    specTable: [
+      brand,
+      spec('Lock', 'القفل', 'One key', 'مفتاح واحد'),
+      spec('Hinges', 'المفصلات', 'Two external hinges', 'مفصلتان خارجيتان'),
+    ],
+    isFeatured: false,
+    order: 3.5,
   },
 
 

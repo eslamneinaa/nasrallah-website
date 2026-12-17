@@ -73,6 +73,10 @@ export const productDetails: Record<string, ProductDetails> = {
   'uchida-safe-k-dial': { model: 'K-N/K', price: 1399, outside: [46.3, 66.5, 51.2], weightKg: 100, country: 'THAILAND', fireHours: 2, colours: ['GREY'] },
   'uchida-safe-k-one-key': { model: 'K-ONE KEY', price: 2990, outside: [46.3, 66.5, 51.2], weightKg: 100, country: 'THAILAND', fireHours: 2, colours: ['BLACK'] },
   'uchida-safe-k-two-key': { model: 'K-TWO KEY', price: 3190, outside: [46.3, 66.5, 51.2], weightKg: 100, country: 'THAILAND', fireHours: 2, colours: ['BEIGE', 'WHITE'] },
+  'uchida-safe-k-one-key-n': { model: 'K-ONE KEY N', price: 3190, outside: [46.3, 66.5, 51.2], weightKg: 100, country: 'THAILAND', fireHours: 2, colours: ['WHITE'] },
+  'uchida-key-safe-sl-70': { model: 'SL-70', price: 2390, outside: [42.2, 51.8, 45.4], weightKg: 70, country: 'THAILAND', fireHours: 2, colours: ['WHITE'] },
+  // Owner 2026-12-17: the watch-winder version of BK-265KE shows its price (19,790), and is made in Korea like the plain one.
+  'uchida-watch-winder-safe-bk-265ke': { model: 'BK-265KE', price: 19790, outside: [64, 122, 60], weightKg: 245, country: 'KOREA', fireHours: 2, colours: ['BLACK'] },
   'uchida-digital-safe-bk-30be': { model: 'BK-30BE', price: 11290, outside: [61, 131, 60], weightKg: 258, country: 'KOREA', fireHours: 2, colours: ['BEIGE', 'BLACK'] },
   'uchida-beige-digital-safe': { model: 'BK-172KE', price: 7150, outside: [58, 85, 51.6], weightKg: 144, country: 'KOREA', fireHours: 2, colours: ['BEIGE'] },
   'uchida-black-digital-safe': { model: 'BK-265KE', price: 10590, inside: [49.3, 99.3, 41.9], outside: [64, 122, 60], weightKg: 245, country: 'KOREA', fireHours: 2, colours: ['BEIGE', 'BLACK'] },
